@@ -1,6 +1,6 @@
 # Post-run committee diagnostics
 
-Codex assisted with implementation, tests and documentation; final analysis and decision remain the student's responsibility. Educational analysis, not investment advice.
+I used Codex for implementation, tests and documentation; the final analysis and decision are my responsibility. Educational analysis, not investment advice.
 
 These are development additions after the locked price experiment. They do not rerun it or change its decision rules, prediction, attempt, result or reflection. `engine.py`, the guarded runner and the existing AI-review context remain unchanged. The committee panels use fixed historical inputs independently of sidebar controls.
 

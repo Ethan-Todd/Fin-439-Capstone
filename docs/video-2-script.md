@@ -30,9 +30,9 @@ The file provides fifty-nine monthly returns after the incomplete September bar 
 
 ### Screen 1 — scroll past diagnostics to qualitative evidence review
 
-The qualitative component sends scenario evidence to Purdue's model and validates the response. The historical request failed, so the saved manual Gemma response is used as evidence. A valid schema and matching quotations are necessary, but the analyst still has to judge the interpretation and KPI.
+The qualitative component sends scenario evidence to Purdue's model and validates the response. The historical request failed, so the saved manual Gemma response is used as evidence. A valid schema and matching quotations are necessary, but I still have to judge the interpretation and KPI.
 
-The app will not advance on missing or stale evidence, a model hold, or absent analyst acceptance. My saved correction is evidence that I challenged the answer, not automatic permission to bypass the hold.
+The app will not advance on missing or stale evidence, a model hold, or absent my acceptance. My saved correction is evidence that I challenged the answer, not automatic permission to bypass the hold.
 
 ### Switch once to Screen 2 — evidence board, section 5
 

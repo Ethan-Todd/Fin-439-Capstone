@@ -26,7 +26,7 @@ Retained Project 1 audit documents identify FY2025 10-K filing March 18, 2026; Q
 
 Financial statements and FCFF are USD millions; divide equity USD millions by diluted shares in millions to obtain USD/share. The denominator is 999.689626 million: latest disclosed 997.689626 million outstanding plus a two-million award dilution proxy. WACC 8.1984% is provisional; beta is undated and debt cost/tax are effective proxies. Finance leases are included once in financing debt; operating lease costs remain in operating expenses. Excess cash addback is zero, an explicit convention. The original five year-end forecast cash flows and year-five terminal discount convention are retained, not a September stub-period revaluation.
 
-The $319.77 case price is inherited from the Project 1 source audit, which reports third-party agreement but lacks a saved exchange-quality record. Scenario growth/margins are analyst assumptions, not factual outcomes. The 15% margin of safety and reuse of 85/15 as a historical paper reference are current user choices, not proven historical policies.
+The $319.77 case price is inherited from the Project 1 source audit, which reports third-party agreement but lacks a saved exchange-quality record. Scenario growth/margins are analyst assumptions, not factual outcomes. The 15% margin of safety and reuse of 85/15 as a historical paper reference are my current choices, not proven historical policies.
 
 ## Estimation and failure behavior
 

@@ -1,10 +1,10 @@
-# Student-only HD-price locked record: prepare, commit, push, then run
+# My HD-price locked record: prepare, commit, push, then run
 
 **Current status:** no Git repository or remote exists in this folder as of preparation. No push was attempted. No changed-price case was run. The prediction template is blank where human judgment is required. Supply a separate Capstone GitHub destination before publishing anything; do not use the original Project 1/2 repositories.
 
 ## Fixed experiment definition
 
-Only HD price (USD/share) changes from the inherited $319.77 case. The downside DCF, proposed 15% margin of safety, 85% SGOV / 15% VOO reference, costs, data/window, decision date, and direct HD weight of zero remain fixed. The saved human record's qualitative gate remains **false**, and the original model assessment is `hold_review`. Parsing revalidation passed but did not grant approval. The runner does not change these facts or reinterpret the student's judgment. This experiment does not test a new qualitative approval or new model call. It records the numerical price gate and full action using the frozen qualitative state.
+Only HD price (USD/share) changes from the inherited $319.77 case. The downside DCF, proposed 15% margin of safety, 85% SGOV / 15% VOO reference, costs, data/window, decision date, and direct HD weight of zero remain fixed. The saved human record's qualitative gate remains **false**, and the original model assessment is `hold_review`. Parsing revalidation passed but did not grant approval. The runner does not change these facts or reinterpret my judgment. This experiment does not test a new qualitative approval or new model call. It records the numerical price gate and full action using the frozen qualitative state.
 
 The app normally binds accepted reviews to their context. This runner does not carry an accepted review into a changed context: its qualitative gate stays closed. If you want a different experiment design or qualitative state, resolve that separately before authoring a prediction; do not silently alter the fixed conditions or after-the-fact record.
 
@@ -30,7 +30,7 @@ Optional field-only check (does not compute a changed case or contact GitHub):
 
 ## Repository destination selected after preparation
 
-The student selected https://github.com/Ethan-Todd/Fin-439-Capstone. The local repository is initialized on `main` with that `origin`; do not repeat `git init` or `git remote add`. The initial publication contains a blank template, not a human-authored prediction. Inspect the destination with:
+I selected https://github.com/Ethan-Todd/Fin-439-Capstone. The local repository is initialized on `main` with that `origin`; do not repeat `git init` or `git remote add`. The initial publication contains a blank template, not a human-authored prediction. Inspect the destination with:
 
 ```bash
 cd /Users/ethantodd/Documents/Codex/FIN_439_Capstone

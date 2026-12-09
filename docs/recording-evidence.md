@@ -61,7 +61,7 @@ Initial error: `AI response must be valid JSON without Markdown fences`.
 
 > In conjunction with comparable sales growth and operating margin use operating leverage ratio as an additional metric. When revenue growth is negligible, operating margin and comparable sales growth are more useful as operating leverage is likely to fluctuate greatly. Review management discussion of project pipeline, integration of acquisitions and input cost to understand changes in operating margin as demand could be similar but other costs may have increased. Neither WACC nor diluted shares are used in this ratio.
 
-The saved judgment retains the earlier parser FAIL and `qualitative_gate_accepted: false`. [Separate reconciliation](../evidence/ai/judgment-reconciliation-2026-12-09.json) links the later PASS without rewriting history. The analyst correction is evidence of challenge, not an automatic override of the hold.
+The saved judgment retains the earlier parser FAIL and `qualitative_gate_accepted: false`. [Separate reconciliation](../evidence/ai/judgment-reconciliation-2026-12-09.json) links the later PASS without rewriting history. My correction is evidence of challenge, not an automatic override of the hold.
 
 ## 5. Technical interface and decision gates
 
@@ -94,7 +94,7 @@ mandate=ret+1e-12>=.05 and reserve+1e-12>=.1 and portfolio['verdict']=='PASS'
 | Direct HD weight | 0% | 0% |
 | Action | KEEP HD ON WATCH | KEEP HD ON WATCH |
 
-[Attempt](../outputs/locked-price-attempt.json), [unaltered result](../outputs/locked-price-result.json), [student reflection](locked-price-reflection.json), [verification](../outputs/locked-price-verification.json). AI-off authorship/execution are self-attested. Codex transcription and timestamp provenance are disclosed. Reflection followed AI-assisted factual clarification. Stale nested no-run wording is superseded by the outer executed record, not erased.
+[Attempt](../outputs/locked-price-attempt.json), [unaltered result](../outputs/locked-price-result.json), [my reflection](locked-price-reflection.json), [verification](../outputs/locked-price-verification.json). AI-off authorship/execution are self-attested. Codex transcription and timestamp provenance are disclosed. Reflection followed AI-assisted factual clarification. Stale nested no-run wording is superseded by the outer executed record, not erased.
 
 ## 8. Diagnostics added afterward
 

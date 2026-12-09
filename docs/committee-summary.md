@@ -4,7 +4,7 @@ This project is for educational purposes and is not investment advice.
 
 # Current visible committee result
 
-Financial action: **KEEP HD ON WATCH; 0% direct HD weight.** System verdict: **DEFER** approval for decision use; continue historical paper validation only.
+My financial action is **KEEP HD ON WATCH; 0% direct HD weight.** My system verdict is **DEFER** approval for decision use; I recommend continued historical paper validation only.
 
 | Material result | Value |
 |---|---:|

@@ -10,7 +10,7 @@ This is a historical September 1, 2026 after-close reconstruction. I reused my e
 
 The link is the downside DCF value per diluted share. The model estimates approximately $220.99. Applying my proposed fifteen-percent margin of safety produces a paper-review ceiling near $187.84. That margin is a disclosed policy assumption, not an original course mandate or an empirically established optimum. At the inherited historical price of $319.77, Home Depot does not qualify for paper research. The ceiling is also not a buy recommendation.
 
-Price is only one gate. The fixed paper reference, eighty-five percent SGOV and fifteen percent VOO, must meet a five-percent estimated annual return objective and a ten-percent minimum SGOV reserve. Valid current qualitative evidence must also receive analyst acceptance. Direct Home Depot weight stays zero even if research opens. A separate all-SGOV benchmark makes the opportunity cost visible: its estimated return is about 3.72 percent, below the objective despite its strong reserve position.
+Price is only one gate. The fixed paper reference, eighty-five percent SGOV and fifteen percent VOO, must meet a five-percent estimated annual return objective and a ten-percent minimum SGOV reserve. Valid current qualitative evidence must also receive my acceptance. Direct Home Depot weight stays zero even if research opens. A separate all-SGOV benchmark makes the opportunity cost visible: its estimated return is about 3.72 percent, below the objective despite its strong reserve position.
 
 AI has a specific role inside this process. It interprets the causal differences between the operating scenarios and proposes a monitoring KPI. The actual Purdue API attempt failed with a network-or-TLS error category. I used the documented manual route and preserved the Gemma response. Its Markdown-wrapped JSON initially failed machine validation. A later parser adjustment accepted one outer JSON code block while preserving the original response and original failure record.
 
@@ -24,4 +24,4 @@ The limitations drive the system verdict. The available file yields fifty-nine c
 
 The recommendations can change, but only with evidence. Opening paper research requires a qualifying price, passing ETF rules and accepted current qualitative evidence; failure of any gate returns HD to watch. Reconsidering system approval requires defensible data timing, a complete window, resolved valuation and qualitative issues, credible stability and independent reproduction. The committee should review that evidence before changing the defer verdict. My main lesson is that integration is more than joining calculations: it is making the conditions for using their output explicit, testable and visible.
 
-Draft only; publishing is optional. The student must review this first-person account before submission or publication.
+This is my draft; publishing is optional. I still need to review it before submission or publication.

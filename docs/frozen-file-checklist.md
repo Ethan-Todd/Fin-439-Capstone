@@ -13,7 +13,7 @@
 - [x] Current visible committee summary, memo, validation record and approximately 800-word launch draft present.
 - [x] Separate scripts and evidence board present; not represented as transcripts.
 - [x] Manifest uses GitHub URLs for present non-video artifacts.
-- [ ] Student's final content/ownership review.
+- [ ] My final content/ownership review.
 - [ ] Final submission commit selected after all recordings and transcripts are added. Current `main` links are navigable but are not a claim of final freeze.
 
 ## Recording and access evidence
