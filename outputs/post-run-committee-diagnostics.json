@@ -1,0 +1,81 @@
+{
+  "scope": "Post-run development diagnostics; not a rerun of the locked experiment",
+  "reverse_dcf": {
+    "target_price": 319.77,
+    "anchor_scenario": "Base",
+    "status": "solved",
+    "tested_shift_range_percentage_points": [
+      -5.0,
+      10.0
+    ],
+    "endpoint_prices": [
+      176.4733151401602,
+      380.11790846794105
+    ],
+    "shift_percentage_points": 6.232748031616212,
+    "implied_growth_path": [
+      0.09732748031616212,
+      0.08732748031616211,
+      0.08732748031616211,
+      0.08732748031616211,
+      0.08732748031616211
+    ],
+    "original_growth_paths": {
+      "Downside": [
+        0.025,
+        0.01,
+        0.015,
+        0.02,
+        0.02
+      ],
+      "Base": [
+        0.035,
+        0.025,
+        0.025,
+        0.025,
+        0.025
+      ],
+      "Upside": [
+        0.045,
+        0.034999999999999996,
+        0.03,
+        0.03,
+        0.03
+      ]
+    },
+    "years": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+    ],
+    "repriced_value": 319.76995255220544,
+    "absolute_price_error": 4.744779454313175e-05,
+    "price_tolerance_usd": 0.0001,
+    "fixed_wacc": 0.08198434559001862,
+    "fixed_terminal_growth": 0.025,
+    "fixed_assumptions": "Base margins, SG&A ratios, capex, tax, working-capital conventions, financing and valuation bridge. Only explicit total revenue growth shifts; terminal growth is unchanged. Not a forecast or approval rule."
+  },
+  "etf_cost_headroom": {
+    "Full eligible sample": {
+      "sample_returns": 59,
+      "gross_estimated_return": 0.05332329444650688,
+      "target_return": 0.05,
+      "cost_headroom_bps": 33.232944465068776,
+      "zero_cost_shortfall_bps": 0.0,
+      "zero_cost_verdict": "PASS",
+      "cost_threshold_bps": 33.232944465068776
+    },
+    "36-month sample": {
+      "sample_returns": 36,
+      "gross_estimated_return": 0.06814423756597332,
+      "target_return": 0.05,
+      "cost_headroom_bps": 181.4423756597332,
+      "zero_cost_shortfall_bps": 0.0,
+      "zero_cost_verdict": "PASS",
+      "cost_threshold_bps": 181.4423756597332
+    }
+  },
+  "cost_convention": "Additional annual arithmetic-return deduction: net = historical gross estimate minus cost. Adjusted-price estimates already reflect fund expenses. No turnover, taxes or annual rebalancing simulated. Exact threshold meets 5%; greater cost fails (numerical tolerance 1e-12)."
+}

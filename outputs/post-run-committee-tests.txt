@@ -1,0 +1,13 @@
+test_committee_panels (test_committee_analysis.CommitteeTests.test_committee_panels) ... 2026-12-09 17:16:34.291 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-09 17:16:34.970 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_cost_boundary_both_windows (test_committee_analysis.CommitteeTests.test_cost_boundary_both_windows) ... ok
+test_no_bracket_and_invalid_range (test_committee_analysis.CommitteeTests.test_no_bracket_and_invalid_range) ... ok
+test_reprices_and_changes_only_growth (test_committee_analysis.CommitteeTests.test_reprices_and_changes_only_growth) ... ok
+test_reused_solver_unchanged (test_committee_analysis.CommitteeTests.test_reused_solver_unchanged) ... ok
+test_zero_cost_shortfall (test_committee_analysis.CommitteeTests.test_zero_cost_shortfall) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.771s
+
+OK

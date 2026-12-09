@@ -1,0 +1,20 @@
+test_ai_hold_cannot_advance (test_finance.FinanceTests.test_ai_hold_cannot_advance) ... ok
+test_ai_missing_invalid_stale_unsupported_claim (test_finance.FinanceTests.test_ai_missing_invalid_stale_unsupported_claim) ... ok
+test_all_gates_and_exact_boundary (test_finance.FinanceTests.test_all_gates_and_exact_boundary) ... ok
+test_bad_risk_matrix (test_finance.FinanceTests.test_bad_risk_matrix) ... ok
+test_contract_mismatch (test_finance.FinanceTests.test_contract_mismatch) ... ok
+test_cross_component_mandate_veto (test_finance.FinanceTests.test_cross_component_mandate_veto) ... ok
+test_frequency_missing_and_insufficient_data (test_finance.FinanceTests.test_frequency_missing_and_insufficient_data) ... ok
+test_independent_dcf_and_bridge (test_finance.FinanceTests.test_independent_dcf_and_bridge) ... ok
+test_independent_numpy_portfolio (test_finance.FinanceTests.test_independent_numpy_portfolio) ... ok
+test_invalid_financial_inputs (test_finance.FinanceTests.test_invalid_financial_inputs) ... ok
+test_known_two_asset_risk (test_finance.FinanceTests.test_known_two_asset_risk) ... ok
+test_monthly_cutoff_and_shortfall (test_finance.FinanceTests.test_monthly_cutoff_and_shortfall) ... ok
+test_operating_scenarios_and_balances (test_finance.FinanceTests.test_operating_scenarios_and_balances) ... ok
+test_sensitivities_and_fixed_weights (test_finance.FinanceTests.test_sensitivities_and_fixed_weights) ... ok
+test_source_snapshots_and_transcription (test_finance.FinanceTests.test_source_snapshots_and_transcription) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.062s
+
+OK

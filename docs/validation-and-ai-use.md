@@ -131,3 +131,7 @@ The prediction commit was recorded at 17:06:56 UTC. The runner records a matchin
 The student's own reconciliation is in the linked reflection, not substituted with an AI-written reflection. The system recommendation remains REVISE / DEFER approval for decision use; historical paper demonstration only. This price-only case does not establish that a newly accepted qualitative review or a qualifying price would open paper research; those conjunctions are covered separately by development tests.
 
 **Stale nested metadata:** the `before` and `after` reports retain inherited routine-report scope labels and the limitation stating “no locked experiment has been run.” That text is stale boilerplate, not the execution status. The outer result explicitly identifies the designated locked experiment and records its actual execution, prediction commit, remote verification and before/after outputs. The related nested claim that manual-fallback evidence is absent is also stale; the evidence chain above supplies it. These original reports remain unchanged to preserve the run record. The null reflection fields in the result are likewise preserved; the later reflection is linked separately.
+
+## Post-run development upgrade
+
+[Reverse DCF and ETF cost-headroom evidence](post-run-committee-diagnostics.md) documents the reused Project 1 solver, actual outputs, six new passing tests and 17 regression checks. These checks occurred after the locked experiment and do not replace or rerun it. Original locked records and decision rules are preserved.

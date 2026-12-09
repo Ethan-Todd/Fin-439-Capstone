@@ -65,3 +65,5 @@ The API is optional for running the demo but **an authentic AI execution and cha
 ## Completion boundary
 
 [Decision memo](docs/decision-memo.md) and [validation record](docs/validation-and-ai-use.md) document actual results and gaps. Human-only work includes the new end-to-end AI-off locked prediction and experiment, final judgment, videos/transcripts and review of all disclosures. Follow [remaining steps](docs/remaining-work.md); do not reuse a past project prediction as new capstone history. Edition A/B are not submitted under the assignment provided. Capstone GitHub destination: [Fin-439-Capstone](https://github.com/Ethan-Todd/Fin-439-Capstone). The locked prediction remains blank; publication of this preparation is not a completed prediction record.
+
+Post-run committee additions: [reverse DCF and ETF cost headroom](docs/post-run-committee-diagnostics.md), displayed with fixed historical assumptions. These diagnostics do not alter the decision gates or rerun the locked experiment.

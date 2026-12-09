@@ -5,6 +5,7 @@ from datetime import datetime,timezone
 import streamlit as st
 import engine
 import ai_review
+import committee_analysis
 
 st.set_page_config(page_title='HD historical committee review',layout='wide')
 st.caption('OpenAI Codex assisted with integration, validation and draft documentation. Final analysis and decision ownership require student review.')
@@ -45,6 +46,27 @@ with st.expander('Operating forecast and interface contract'):
 st.subheader('ETF reference and fixed comparisons')
 st.dataframe([{'Portfolio':n,'Estimated annual return':f"{v['net_estimated_return']:.4%}",'Annualized volatility':f"{v['volatility']:.4%}",'SGOV reserve':f"{v['reserve_weight']:.2%}",'Verdict':v['verdict'],'Violated rules':'; '.join(v['violated_rules']) or 'None'} for n,v in report['portfolios'].items()],hide_index=True)
 st.caption('PASS tests only 5% estimated return and 10% SGOV reserve. It does not establish suitability, full data-window compliance or adoption readiness. These are estimates, not realized performance.')
+
+st.subheader('Reverse DCF — historical $319.77 price')
+st.caption('Post-run development diagnostics. Fixed historical inputs; sidebar controls do not change these panels or their Base-scenario anchor.')
+try:
+    diagnostics=committee_analysis.build_diagnostics()
+    reverse=diagnostics['reverse_dcf']
+    st.write(f"Tested uniform growth shift: {reverse['tested_shift_range_percentage_points'][0]:+.2f} to {reverse['tested_shift_range_percentage_points'][1]:+.2f} percentage points; endpoint values ${reverse['endpoint_prices'][0]:.4f} and ${reverse['endpoint_prices'][1]:.4f} per diluted share.")
+    paths=dict(reverse['original_growth_paths'])
+    if reverse['implied_growth_path'] is not None:
+        st.write(f"Implied uniform shift from Base: **{reverse['shift_percentage_points']:+.4f} percentage points**. Repriced HD: **${reverse['repriced_value']:.6f}**; tolerance ${reverse['price_tolerance_usd']:.4f}/share.")
+        paths['Implied at $319.77 (Base other assumptions)']=reverse['implied_growth_path']
+    else:
+        st.warning('No solution in the tested range: '+reverse['status'])
+    st.dataframe([{'Revenue growth path':name,**{str(year):f'{g:.4%}' for year,g in zip(reverse['years'],path)}} for name,path in paths.items()],hide_index=True)
+    st.caption(f"WACC fixed at {reverse['fixed_wacc']:.4%}; terminal growth fixed at {reverse['fixed_terminal_growth']:.2%}. "+reverse['fixed_assumptions'])
+    st.subheader('ETF annual cost headroom — fixed 85% SGOV / 15% VOO')
+    st.dataframe([{'Sample':name,'Monthly returns':v['sample_returns'],'Zero-cost estimated annual return':f"{v['gross_estimated_return']:.4%}",'Additional annual cost headroom (bp)':v['cost_headroom_bps'],'Zero-cost shortfall (bp)':v['zero_cost_shortfall_bps'],'Zero-cost verdict':v['zero_cost_verdict']} for name,v in diagnostics['etf_cost_headroom'].items()],hide_index=True)
+    st.caption(diagnostics['cost_convention'])
+    st.download_button('Download post-run committee diagnostics',json.dumps(diagnostics,indent=2),'post-run-committee-diagnostics.json')
+except (ValueError,KeyError,OSError) as exc:
+    st.error('Committee diagnostics unavailable: '+str(exc))
 
 st.subheader('Historical data cutoff')
 st.warning(f"Only {report['data']['return_count']} completed monthly returns are available in the reused file; 60 are needed for a full five-year sample. September 2026 is excluded. Current calculation uses {report['sample_returns_used']} returns.")
