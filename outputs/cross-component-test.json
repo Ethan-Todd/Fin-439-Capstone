@@ -1,0 +1,45 @@
+{
+  "scope": "Routine engineering test, not locked evidence or actual analyst approval",
+  "qualitative_acceptance": "Synthetic True only to isolate the mandate gate",
+  "price": 178.45,
+  "annual_cost_stress": 0.02,
+  "control": {
+    "action": "OPEN PAPER RESEARCH",
+    "direct_HD_weight": 0.0,
+    "price_qualifies": true,
+    "mandate_passes": true,
+    "qualitative_accepted": true,
+    "review_ceiling": 187.83810075432368,
+    "reasons": [],
+    "meaning": "Paper research only; no HD purchase, no change to ETF reference, no live capital authorization."
+  },
+  "stressed": {
+    "action": "KEEP HD ON WATCH",
+    "direct_HD_weight": 0.0,
+    "price_qualifies": true,
+    "mandate_passes": false,
+    "qualitative_accepted": true,
+    "review_ceiling": 187.83810075432368,
+    "reasons": [
+      "ETF paper reference fails mandate"
+    ],
+    "meaning": "Paper research only; no HD purchase, no change to ETF reference, no live capital authorization."
+  },
+  "stressed_reference": {
+    "weights": {
+      "SGOV": 0.85,
+      "IEF": 0.0,
+      "LQD": 0.0,
+      "VOO": 0.15
+    },
+    "gross_estimated_return": 0.05332329444650688,
+    "annual_cost": 0.02,
+    "net_estimated_return": 0.033323294446506876,
+    "volatility": 0.02470562673308218,
+    "reserve_weight": 0.85,
+    "verdict": "FAIL",
+    "violated_rules": [
+      "Estimated annual return below 5%"
+    ]
+  }
+}

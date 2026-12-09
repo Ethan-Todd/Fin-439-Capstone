@@ -1,0 +1,15 @@
+item,required,local_path,github_or_video_url,duration,timestamp_index,access_verified,frozen_commit,status
+Research evolution,no,,,,,no,,Edition A/B kept privately; not submitted
+Repository,yes,,https://github.com/Ethan-Todd/Fin-439-Capstone,,,no,,Destination selected; initial publication contains blank locked prediction
+Visible executed output,yes,outputs/historical-analysis.md,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/outputs/historical-analysis.md,,,no,,Executed routine historical result
+Decision memo,yes,docs/decision-memo.md,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/decision-memo.md,,,no,,Draft; student ownership review pending
+Validation and AI use,yes,docs/validation-and-ai-use.md,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/validation-and-ai-use.md,,,no,,"Failed API attempt, manual response, revalidation and student correction recorded; locked record incomplete"
+Video 1,yes,,,,,no,,MISSING; maximum 6:00; actual duration/index/access unknown
+Transcript Video 1,yes,,,,,no,,MISSING; actual spoken transcript required
+Video 2,yes,,,,,no,,MISSING; maximum 10:00; actual duration/index/access unknown
+Transcript Video 2,yes,,,,,no,,MISSING; actual spoken transcript required
+Video 3,yes,,,,,no,,MISSING; maximum 8:00; actual duration/index/access unknown
+Transcript Video 3,yes,,,,,no,,MISSING; actual spoken transcript required
+Optional deployment,no,,,,,no,,Not deployed
+Launch-post draft,yes,docs/launch-post.md,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/launch-post.md,,,no,,MISSING; approximately 800 words; publishing optional
+AI-component pointer,yes,ai_review.py,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/ai_review.py,,,no,,request_purdue; validate_review; accepted_review; actual failed API and manual fallback evidence linked in validation document

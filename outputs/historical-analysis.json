@@ -1,0 +1,225 @@
+{
+  "scope": "Routine AI-assisted historical reconstruction; NOT a Locked Changed-Input Record",
+  "decision_date": "2026-09-01",
+  "cutoff": "2026-09-01 after US market close (date-level reconstruction, not intraday proof)",
+  "data": {
+    "cutoff": "2026-09-01 after US market close (date-level reconstruction, not intraday proof)",
+    "first_month_label": "2021-09-01",
+    "last_complete_month_label": "2026-08-01",
+    "last_complete_period_end": "2026-08-31",
+    "price_count": 60,
+    "return_count": 59,
+    "excluded_month_labels": [
+      "2026-09-01"
+    ],
+    "five_year_requirement_satisfied": false,
+    "original_sha256": "600b080f99353ef49334eeb0a25af10586b89659692c4ee7a08de420fbbac961",
+    "filtered_sha256": "0617b504d1e7a53127591e51f0a622fb68518fbc4658f286faebdd3a8cc37019",
+    "availability": "Period-complete reconstruction using later-retrieved adjusted prices; not a September 1 vintage archive."
+  },
+  "sample_returns_used": 59,
+  "hd_price": 319.77,
+  "price_basis": "Reused Project 1 September 1 close; source audit retained, exchange-quality archive incomplete",
+  "proposed_margin_of_safety": 0.15,
+  "corporate_cases": {
+    "Downside": {
+      "explicit_pv": 64361.33799738672,
+      "terminal_pv": 209452.07458101344,
+      "enterprise_value": 273813.41257840017,
+      "cash": 0.0,
+      "debt": 52896.0,
+      "equity_value": 220917.41257840017,
+      "value_per_share": 220.98600088743962,
+      "terminal_share": 0.7649445387232141,
+      "fcff_usd_millions": [
+        15380.24183060235,
+        15689.956196351282,
+        16233.067945725928,
+        16835.732861292592,
+        17267.17350009713
+      ],
+      "wacc": 0.08198434559001862,
+      "terminal_growth": 0.025,
+      "scenario_cause": "Housing affordability keeps big projects weak; fixed-cost deleverage and input costs pressure margins while committed capability spending continues.",
+      "balance_gap_max": 1.4551915228366852e-11,
+      "cash_gap_max": 0.0
+    },
+    "Base": {
+      "explicit_pv": 67197.74660677894,
+      "terminal_pv": 219621.89599945102,
+      "enterprise_value": 286819.64260623,
+      "cash": 0.0,
+      "debt": 52896.0,
+      "equity_value": 233923.64260623,
+      "value_per_share": 233.9962689642135,
+      "terminal_share": 0.7657142795515102,
+      "fcff_usd_millions": [
+        15658.54895180784,
+        16567.152351104505,
+        17094.70561815545,
+        17636.47810696457,
+        18105.57088168642
+      ],
+      "wacc": 0.08198434559001862,
+      "terminal_growth": 0.025,
+      "scenario_cause": "FY2026 uses the midpoint of total-sales and comparable-sales guidance; acquired/new capacity fades as organic repair-and-remodel demand normalizes.",
+      "balance_gap_max": 1.4551915228366852e-11,
+      "cash_gap_max": 0.0
+    },
+    "Upside": {
+      "explicit_pv": 70717.71026783777,
+      "terminal_pv": 236012.33128371634,
+      "enterprise_value": 306730.0415515541,
+      "cash": 0.0,
+      "debt": 52896.0,
+      "equity_value": 253834.0415515541,
+      "value_per_share": 253.9128494983043,
+      "terminal_share": 0.7694464164314607,
+      "fcff_usd_millions": [
+        16057.74670089157,
+        17161.685999574358,
+        18175.861580251898,
+        18840.344753106292,
+        19456.794021212096
+      ],
+      "wacc": 0.08198434559001862,
+      "terminal_growth": 0.025,
+      "scenario_cause": "Stronger project demand raises volume and utilization; acquisition integration and operating leverage improve margins while higher reinvestment supports growth.",
+      "balance_gap_max": 1.4551915228366852e-11,
+      "cash_gap_max": 0.0
+    }
+  },
+  "transfer": {
+    "issuer": "HD",
+    "metric": "downside_dcf_per_diluted_share",
+    "unit": "USD/share",
+    "decision_date": "2026-09-01",
+    "diluted_shares_millions": 999.689626,
+    "value": 220.98600088743962
+  },
+  "portfolios": {
+    "85/15 paper reference": {
+      "weights": {
+        "SGOV": 0.85,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VOO": 0.15
+      },
+      "gross_estimated_return": 0.05332329444650688,
+      "annual_cost": 0.0,
+      "net_estimated_return": 0.05332329444650688,
+      "volatility": 0.02470562673308218,
+      "reserve_weight": 0.85,
+      "verdict": "PASS",
+      "violated_rules": []
+    },
+    "100% SGOV policy benchmark": {
+      "weights": {
+        "SGOV": 1.0,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VOO": 0.0
+      },
+      "gross_estimated_return": 0.037178659776174586,
+      "annual_cost": 0.0,
+      "net_estimated_return": 0.037178659776174586,
+      "volatility": 0.005031239088174905,
+      "reserve_weight": 1.0,
+      "verdict": "FAIL",
+      "violated_rules": [
+        "Estimated annual return below 5%"
+      ]
+    },
+    "Equal weight": {
+      "weights": {
+        "SGOV": 0.25,
+        "IEF": 0.25,
+        "LQD": 0.25,
+        "VOO": 0.25
+      },
+      "gross_estimated_return": 0.04232901283495209,
+      "annual_cost": 0.0,
+      "net_estimated_return": 0.04232901283495209,
+      "volatility": 0.07480169851406773,
+      "reserve_weight": 0.25,
+      "verdict": "FAIL",
+      "violated_rules": [
+        "Estimated annual return below 5%"
+      ]
+    },
+    "Inverse volatility (fixed eligible full sample)": {
+      "weights": {
+        "SGOV": 0.8696849281097809,
+        "IEF": 0.057737664363173326,
+        "LQD": 0.04485961230556307,
+        "VOO": 0.027717795221482742
+      },
+      "gross_estimated_return": 0.03563260938234264,
+      "annual_cost": 0.0,
+      "net_estimated_return": 0.03563260938234264,
+      "volatility": 0.013526857935358157,
+      "reserve_weight": 0.8696849281097809,
+      "verdict": "FAIL",
+      "violated_rules": [
+        "Estimated annual return below 5%"
+      ]
+    }
+  },
+  "decision": {
+    "action": "KEEP HD ON WATCH",
+    "direct_HD_weight": 0.0,
+    "price_qualifies": false,
+    "mandate_passes": true,
+    "qualitative_accepted": false,
+    "review_ceiling": 187.83810075432368,
+    "reasons": [
+      "HD price exceeds proposed paper-review ceiling",
+      "Qualitative evidence review not accepted by analyst"
+    ],
+    "meaning": "Paper research only; no HD purchase, no change to ETF reference, no live capital authorization."
+  },
+  "controls": {
+    "annual_cost": 0.0,
+    "etf_return_shift": 0.0,
+    "wacc_shift": 0.0,
+    "operating_growth_shift": 0.0,
+    "last_36": false
+  },
+  "stability": {
+    "full_eligible_optimum": {
+      "weights": {
+        "SGOV": 0.85,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VOO": 0.15
+      },
+      "expected_return": 0.05332329444650688,
+      "volatility": 0.02470562673308218,
+      "reserve_eligible_weight": 0.85
+    },
+    "last_36_optimum": {
+      "weights": {
+        "SGOV": 0.95,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VOO": 0.05
+      },
+      "expected_return": 0.05261253052753902,
+      "volatility": 0.0069838945735239315,
+      "reserve_eligible_weight": 0.95
+    },
+    "largest_weight_change": 0.09999999999999999,
+    "passes_five_point_condition": false
+  },
+  "system_recommendation": "REVISE / DEFER approval for decision use; permit historical paper demonstration only",
+  "limitations": [
+    "59 eligible monthly returns, not the mandate five years of 60 returns.",
+    "Later-retrieved adjusted prices are not a frozen September 1 vintage; no historical point-in-time safety claim.",
+    "The 85/15 reference and proposed policy are reused retrospectively, not proven to have been selected by September 1.",
+    "Historical arithmetic estimates are not forecasts guaranteed to occur or realized portfolio performance. Annual rebalancing, turnover and taxes are not simulated.",
+    "WACC beta/debt/tax proxies, dilution and excess cash remain provisional; original end-year five-period DCF convention retained, not a stub-period September valuation.",
+    "No authenticated Purdue AI execution or manual-fallback evidence is supplied yet; no locked experiment has been run.",
+    "VOO may include indirect HD exposure; direct HD weight remains zero, no look-through weight has been measured."
+  ],
+  "context_sha256": "7c772d4f734ae5f23e204d8d28c1140183c5200dc96de4abc59479aca76f87cb"
+}

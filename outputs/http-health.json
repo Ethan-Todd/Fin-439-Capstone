@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-08T02:14:49.092177+00:00",
+  "url": "http://127.0.0.1:8502",
+  "checks": [
+    {
+      "path": "/_stcore/health",
+      "status": 200,
+      "body": "ok",
+      "bytes": 2
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "body": "HTML received",
+      "bytes": 6467
+    }
+  ],
+  "scope": "HTTP startup/health; interactive execution separately tested with Streamlit AppTest",
+  "initial_failure": "Restricted sandbox denied binding localhost; rerun with permission succeeded"
+}

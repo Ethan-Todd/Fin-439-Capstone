@@ -1,0 +1,92 @@
+{
+  "checked_at_utc": "2026-12-08T02:15:39.938641+00:00",
+  "all_original_copied_files_unchanged": true,
+  "project1_preexisting_difference": "One leading blank line in home_depot_fcff_model.py; preserved",
+  "checks": [
+    {
+      "source_repo": "2026-08-25/op/FIN 439/home_depot_project_1_rebuild",
+      "source_path": "home_depot_fcff_model.py",
+      "unchanged": true
+    },
+    {
+      "source_repo": "2026-08-25/op/FIN 439/home_depot_project_1_rebuild",
+      "source_path": "part3_analysis.py",
+      "unchanged": true
+    },
+    {
+      "source_repo": "2026-08-25/op/FIN 439/home_depot_project_1_rebuild",
+      "source_path": "01_base_year_reconciliation.md",
+      "unchanged": true
+    },
+    {
+      "source_repo": "2026-08-25/op/FIN 439/home_depot_project_1_rebuild",
+      "source_path": "03_valuation_basis.md",
+      "unchanged": true
+    },
+    {
+      "source_repo": "2026-08-25/op/FIN 439/home_depot_project_1_rebuild",
+      "source_path": "13_source_consistency_audit.md",
+      "unchanged": true
+    },
+    {
+      "source_repo": "2026-08-25/op/FIN 439/home_depot_project_1_rebuild",
+      "source_path": "23_erp_evidence.md",
+      "unchanged": true
+    },
+    {
+      "source_repo": "2026-08-25/op/FIN 439/home_depot_project_1_rebuild",
+      "source_path": "05_part3_visible_output.txt",
+      "unchanged": true
+    },
+    {
+      "source_repo": "2026-08-25/op/FIN 439/home_depot_project_1_rebuild",
+      "source_path": "source_evidence/Damodaran_ERPbymonth_downloaded_2026-10-19.xlsx",
+      "unchanged": true
+    },
+    {
+      "source_repo": "2026-08-25/op/FIN 439/home_depot_project_1_rebuild",
+      "source_path": "source_evidence/Damodaran_home_downloaded_2026-10-19.html",
+      "unchanged": true
+    },
+    {
+      "source_repo": "FIN_439_Project_2_repository",
+      "source_path": "portfolio.py",
+      "unchanged": true
+    },
+    {
+      "source_repo": "FIN_439_Project_2_repository",
+      "source_path": "prices.csv",
+      "unchanged": true
+    },
+    {
+      "source_repo": "FIN_439_Project_2_repository",
+      "source_path": "project_2_mandate.md",
+      "unchanged": true
+    },
+    {
+      "source_repo": "FIN_439_Project_2_repository",
+      "source_path": "requirements-lock.txt",
+      "unchanged": true
+    },
+    {
+      "source_repo": "FIN_439_Project_2_repository",
+      "source_path": "price_sources/yahoo_VOO_monthly_2021-09_to_2026-09.json",
+      "unchanged": true
+    },
+    {
+      "source_repo": "FIN_439_Project_2_repository",
+      "source_path": "price_sources/yahoo_IEF_monthly_2021-09_to_2026-09.json",
+      "unchanged": true
+    },
+    {
+      "source_repo": "FIN_439_Project_2_repository",
+      "source_path": "price_sources/yahoo_SGOV_monthly_2021-09_to_2026-09.json",
+      "unchanged": true
+    },
+    {
+      "source_repo": "FIN_439_Project_2_repository",
+      "source_path": "price_sources/yahoo_LQD_monthly_2021-09_to_2026-09.json",
+      "unchanged": true
+    }
+  ]
+}

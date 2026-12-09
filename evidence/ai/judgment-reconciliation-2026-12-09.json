@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-12-09T16:37:58.144190+00:00",
+  "scope": "Agent evidence-link reconciliation; not a new student judgment, model call or locked experiment",
+  "failed_api_attempt": "review-25a6fe62c19d4a02821a6dca1ae2bee0.json",
+  "original_manual_response": "review-14b6e5e53480422b9cf89ead69f193d9.json",
+  "passing_revalidation": "revalidation-14b6e5e53480422b9cf89ead69f193d9-20261208T161233378896Z.json",
+  "student_judgment": "review-0472fdf49e8b4adfbf9ad4f7cc69caf1.json",
+  "student_disposition": "corrected",
+  "reasoning_matches_document_verbatim": true,
+  "correction_matches_document_verbatim": true,
+  "saved_judgment_machine_validation": {
+    "status": "FAIL",
+    "schema_version": 2,
+    "errors": [
+      "AI response must be valid JSON without Markdown fences"
+    ]
+  },
+  "saved_qualitative_gate_accepted": false,
+  "linked_revalidation_machine_validation": {
+    "status": "PASS",
+    "schema_version": 2,
+    "parser_version": 2,
+    "errors": [],
+    "boundary": "Schema, exact quotes and context only; KPI discrimination needs human judgment."
+  },
+  "original_model_assessment": "hold_review",
+  "interpretation": "Parser PASS does not change original hold_review or the saved false gate. No new human approval inferred.",
+  "original_record_sha256": {
+    "review-0472fdf49e8b4adfbf9ad4f7cc69caf1.json": "746a791b941b5cbae977a513ad0d2a15330cd398bcc34d434eaf6da10d3c660b",
+    "review-14b6e5e53480422b9cf89ead69f193d9.json": "062f7c69a13bef6a56aa1f607b425a2a95627a871e3f686a05b5d1784aab691c",
+    "review-14685a0d10224126be2426aac41255c4.json": "d5a6cac458679762b96432a2faf2657c47076264e0c7c14a0a4d41e51c0409f3",
+    "review-25a6fe62c19d4a02821a6dca1ae2bee0.json": "26e3b997e8fec36b73d4b0e34919ff2b46bc49eed71a94fa26fb9c2ae931b7b3",
+    "revalidation-14b6e5e53480422b9cf89ead69f193d9-20261208T161233378896Z.json": "3349cb297bca7a0f4ae4e859a01aeb8038746495090326e7f74e2c75870e0ca7"
+  }
+}

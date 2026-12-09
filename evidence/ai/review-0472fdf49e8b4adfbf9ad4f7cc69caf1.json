@@ -1,0 +1,20 @@
+{
+  "route": "Student human review",
+  "recorded_at_utc": "2026-12-09T16:34:23.171439+00:00",
+  "scope": "Student-supplied reflection on real AI output; NOT locked evidence",
+  "original_evidence": "review-14b6e5e53480422b9cf89ead69f193d9.json",
+  "context_sha256": "7c772d4f734ae5f23e204d8d28c1140183c5200dc96de4abc59479aca76f87cb",
+  "disposition": "corrected",
+  "reasoning_verbatim": "I would keep the operating leverage ratio as an additional metric. This ratio measures the degree to which operating income increases as sales increase. When sales don't increase, the operating leverage ratio fluctuates. I would also use other measures such as same store sales and operating margins to evaluate if the increase is demand based or due to other reasons like increased costs of inputs or integration of acquisitions. I would also note Gemma's misunderstanding regarding use of WACC and diluted share count in the ratio.",
+  "correction_verbatim": "In conjunction with comparable sales growth and operating margin use operating leverage ratio as an additional metric. When revenue growth is negligible, operating margin and comparable sales growth are more useful as operating leverage is likely to fluctuate greatly. Review management discussion of project pipeline, integration of acquisitions and input cost to understand changes in operating margin as demand could be similar but other costs may have increased. Neither WACC nor diluted shares are used in this ratio.",
+  "machine_validation": {
+    "status": "FAIL",
+    "schema_version": 2,
+    "errors": [
+      "AI response must be valid JSON without Markdown fences"
+    ]
+  },
+  "qualitative_gate_accepted": false,
+  "evidence_id": "0472fdf49e8b4adfbf9ad4f7cc69caf1",
+  "saved_filename": "review-0472fdf49e8b4adfbf9ad4f7cc69caf1.json"
+}

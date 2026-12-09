@@ -1,0 +1,27 @@
+```json
+{
+  "context_sha256": "7c772d4f734ae5f23e204d8d28c1140183c5200dc96de4abc59479aca76f87cb",
+  "assessment": "hold_review",
+  "summary": "The research signal relies on price-based interpretations that are vulnerable to structural demand shifts and model sensitivity to WACC proxies, requiring qualitative validation of margin drivers.",
+  "concerns": [
+    {
+      "source_id": "DOWNSIDE_CAUSE",
+      "quote": "Housing affordability keeps big projects weak; fixed-cost deleverage and input costs pressure margins while committed capability spending continues.",
+      "implication": "Demand weakness from affordability constraints creates a scenario where margin compression occurs despite high capability spending, potentially causing price-based signals to misinterpret fixed-cost pressures as temporary volatility rather than structural decline."
+    },
+    {
+      "source_id": "UPSIDE_CAUSE",
+      "quote": "Stronger project demand raises volume and utilization; acquisition integration and operating leverage improve margins while higher reinvestment supports growth.",
+      "implication": "Positive price signals may actually reflect the benefits of operating leverage and utilization gains, but the analyst cannot distinguish if this is due to organic demand or transient integration effects without further qualitative evidence."
+    }
+  ],
+  "proposed_kpi": {
+    "name": "Operating Leverage Sensitivity Index",
+    "definition": "A measure of the ratio between percentage change in operating income and percentage change in revenue, evaluated against stated capability spending levels.",
+    "downside_expectation": "The index would show declining margins or stagnant operating income relative to revenue as fixed costs remain high amidst low utilization.",
+    "upside_expectation": "The index would show accelerating operating income growth as volume increases and fixed-cost absorption improves.",
+    "why_discriminates": "It differentiates whether price movements are driven by genuine demand-led utilization (upside) or are being masked by structural margin pressures from unabsorbed fixed costs (downside).",
+    "limitation": "The index is constrained by the provisional nature of the WACC and the potential for diluted shares and tax proxies to skew the underlying income components."
+  }
+}
+```

@@ -1,0 +1,22 @@
+{
+  "exercise": "Capstone HD-price-only Locked Changed-Input Record",
+  "input_name": "HD price",
+  "unit": "USD per share",
+  "old_value": 319.77,
+  "new_value": null,
+  "expected_output_direction": "",
+  "expected_decision_effect": "",
+  "finance_reasoning": "",
+  "authored_at_utc": "",
+  "ai_off_authorship_attested": null,
+  "changed_case_not_previously_run_attested": null,
+  "fixed_conditions": {
+    "decision_date": "2026-09-01",
+    "margin_of_safety": 0.15,
+    "reference_weights": {"SGOV": 0.85, "IEF": 0.0, "LQD": 0.0, "VOO": 0.15},
+    "direct_HD_weight": 0.0,
+    "annual_cost": 0.0,
+    "source_judgment": "evidence/ai/review-0472fdf49e8b4adfbf9ad4f7cc69caf1.json",
+    "qualitative_gate_accepted": false
+  }
+}

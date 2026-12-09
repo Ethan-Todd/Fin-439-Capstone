@@ -1,0 +1,64 @@
+{
+  "scope": "Routine automated verification; not locked record or human ownership proof",
+  "executed_at_utc": "2026-12-08T02:22:28.634732+00:00",
+  "python": "3.14.7",
+  "platform": "macOS-26.3-arm64-arm-64bit-Mach-O",
+  "environment_prefix": "/Users/ethantodd/Documents/Codex/FIN_439_Capstone/.venv",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.256,
+      "log": "outputs/pip-check.txt"
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.216,
+      "log": "outputs/test-results.txt"
+    },
+    {
+      "command": [
+        "python",
+        "engine.py",
+        "--write"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.112,
+      "log": "outputs/routine-run.txt"
+    },
+    {
+      "check": "Saved output equals independent repeat build",
+      "passed": true
+    },
+    {
+      "check": "Operating scenario extraction matches original dictionary",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "file_sha256": {
+    "app.py": "14747dc028784cfc014908e320bbf5580fceb199d7ab395eabec405306dacaa1",
+    "engine.py": "61a0d81f6679a427ba9c31ca930c2f65c97830eaa07f20e787a42e35f5e988c6",
+    "ai_review.py": "7a92b34eab7d153d1ce84ac2de60b483ae62728bfdeb197dde16bdbe128df99d",
+    "tests/test_finance.py": "45f9e9c456b535cd21f3d1937f5590d7f550b4c6164e2a706ebc8c844aaa2366",
+    "tests/test_app.py": "17511a71d3bab46e15d302dee78e81e5931392a3fd79abd0ce165c4868279727",
+    "tests/test_ai_evidence.py": "054a374746226408a7107c25bf44c9bd02ba63edbd6694941b8909a585b36c49",
+    "launch_with_purdue.py": "970fff7eb482ad059477c89dc53b38d1f333886cfa2c0745a6df8d4ebf5fccdd",
+    "requirements-lock.txt": "667145601ad4cb3d0800830a6a00cb5f253c387d3618f5eef696514295471cd3",
+    "data/operating_scenarios.json": "0bb8f506855ea23259a13ae2e846a30f1ee78234343f143753c2e9a9f298aa52"
+  }
+}

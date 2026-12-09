@@ -1,0 +1,26 @@
+{
+  "scope": "Revalidation of unchanged saved manual response; no new model call or locked experiment",
+  "revalidated_at_utc": "2026-12-08T16:12:33.378896+00:00",
+  "original_record": "review-14b6e5e53480422b9cf89ead69f193d9.json",
+  "original_sha256": "062f7c69a13bef6a56aa1f607b425a2a95627a871e3f686a05b5d1784aab691c",
+  "raw_response_sha256": "4e70e759ee6e811ea4380a43b558ec32d5e7f884a6328b227efd71a8e884e1f3",
+  "original_machine_validation": {
+    "status": "FAIL",
+    "schema_version": 2,
+    "errors": [
+      "AI response must be valid JSON without Markdown fences"
+    ]
+  },
+  "machine_validation": {
+    "status": "PASS",
+    "schema_version": 2,
+    "parser_version": 2,
+    "errors": [],
+    "boundary": "Schema, exact quotes and context only; KPI discrimination needs human judgment."
+  },
+  "validator_sha256": "14e8a185d977d0e06db5b5af4b1664f05e04d182c3022631df975d562dd383e3",
+  "context_checked_against": "Original saved report",
+  "matches_current_default_context": true,
+  "parsing_policy": "One outer Markdown JSON code block may be removed from a parsing copy only; all other checks unchanged",
+  "original_unchanged": true
+}

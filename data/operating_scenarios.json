@@ -1,0 +1,116 @@
+{
+  "Downside": {
+    "organic": [
+      0.0,
+      0.005,
+      0.015,
+      0.02,
+      0.02
+    ],
+    "acquisition": [
+      0.025,
+      0.005,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gross_margin": [
+      0.331,
+      0.33,
+      0.33,
+      0.331,
+      0.332
+    ],
+    "sga_gp": [
+      0.57,
+      0.57,
+      0.565,
+      0.56,
+      0.56
+    ],
+    "capex": [
+      4200.0,
+      4200.0,
+      4100.0,
+      4100.0,
+      4100.0
+    ],
+    "cause": "Housing affordability keeps big projects weak; fixed-cost deleverage and input costs pressure margins while committed capability spending continues."
+  },
+  "Base": {
+    "organic": [
+      0.01,
+      0.02,
+      0.025,
+      0.025,
+      0.025
+    ],
+    "acquisition": [
+      0.025,
+      0.005,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gross_margin": [
+      0.331,
+      0.332,
+      0.333,
+      0.334,
+      0.334
+    ],
+    "sga_gp": [
+      0.565,
+      0.56,
+      0.56,
+      0.56,
+      0.56
+    ],
+    "capex": [
+      4200.0,
+      4200.0,
+      4200.0,
+      4200.0,
+      4200.0
+    ],
+    "cause": "FY2026 uses the midpoint of total-sales and comparable-sales guidance; acquired/new capacity fades as organic repair-and-remodel demand normalizes."
+  },
+  "Upside": {
+    "organic": [
+      0.02,
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "acquisition": [
+      0.025,
+      0.005,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gross_margin": [
+      0.331,
+      0.333,
+      0.335,
+      0.336,
+      0.336
+    ],
+    "sga_gp": [
+      0.555,
+      0.55,
+      0.545,
+      0.545,
+      0.545
+    ],
+    "capex": [
+      4300.0,
+      4400.0,
+      4400.0,
+      4400.0,
+      4400.0
+    ],
+    "cause": "Stronger project demand raises volume and utilization; acquisition integration and operating leverage improve margins while higher reinvestment supports growth."
+  }
+}
