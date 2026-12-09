@@ -1,0 +1,10 @@
+{
+  "recorded_at_utc": "2026-12-09T17:06:55.909729+00:00",
+  "prediction": "docs/locked-price-prediction.json",
+  "timestamp_entered": "2026-12-09T17:04:53Z",
+  "timestamp_basis": "Filesystem modification time of the saved user-supplied prediction before this timestamp edit. This is the Codex transcription/save time, not independently verified human authoring time.",
+  "prior_prediction_sha256": "38e49684f4fffe480aa57b5ebb60197eb39248c712151d26405dcf43c1c270df",
+  "authorship": "Student confirmed in chat that they wrote the prediction themselves with AI assistance off before trying the changed case. Codex transcribed the supplied wording and populated the structured fields; Codex did not compose the prediction. The revised wording was supplied by the student.",
+  "attestation_boundary": "AI-off authorship and unrun status are student self-attestations, not independent verification. Transcription, template checking, timestamp entry and Git operations were AI-assisted.",
+  "execution": "No designated experiment executed by Codex. Student must close AI assistance before executing the guarded command."
+}
