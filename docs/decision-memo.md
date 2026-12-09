@@ -2,6 +2,8 @@ I used OpenAI Codex for coding, debugging, testing, and documentation, and Purdu
 
 This project is for educational purposes and is not investment advice.
 
+**Author and project owner: Ethan Todd.**
+
 # Committee decision memo — historical September 1, 2026
 
 **My financial action: KEEP HD ON WATCH; direct HD weight 0%. My system verdict: DEFER approval for decision use.** I ask the committee to permit further historical paper validation, not live investment or ETF reallocation. This retrospective after-close case joins corporate valuation and an investment mandate; it is not proof that these policies or later-retrieved data were available then.

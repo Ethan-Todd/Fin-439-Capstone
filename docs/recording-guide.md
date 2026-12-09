@@ -1,5 +1,7 @@
 # Recording preparation — scripts are not transcripts
 
+**Author and project owner: Ethan Todd.**
+
 Review the first-person ownership statements and all figures before reading them aloud. The scripts are drafts supplied at your request; they do not prove a video was recorded. Keep your face visible throughout each recording. Use YouTube Unlisted or Public, never Private. Do not record credentials or private account pages.
 
 ## Start the live app

@@ -2,6 +2,8 @@ I used OpenAI Codex for coding, debugging, testing, and documentation, and Purdu
 
 This project is for educational purposes and is not investment advice.
 
+**Author and project owner: Ethan Todd.**
+
 # Current visible committee result
 
 My financial action is **KEEP HD ON WATCH; 0% direct HD weight.** My system verdict is **DEFER** approval for decision use; I recommend continued historical paper validation only.

@@ -2,6 +2,8 @@ I used OpenAI Codex for coding, debugging, testing, and documentation, and Purdu
 
 This project is for educational purposes and is not investment advice.
 
+**Author and project owner: Ethan Todd.**
+
 # One committee decision from two finance projects
 
 A valuation can look precise while the decision it supports remains uncertain. My FIN 439 capstone connects Home Depot operating scenarios and a discounted cash flow model with an ETF investment mandate. The committee receives two recommendations: keep Home Depot on watch with zero direct weight, and defer approval of the system for decision use. Continued paper validation is appropriate; live investment is not the requested action.

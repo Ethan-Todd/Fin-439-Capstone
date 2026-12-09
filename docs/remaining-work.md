@@ -1,5 +1,7 @@
 # Personal steps before Brightspace submission
 
+**Author and project owner: Ethan Todd.**
+
 The app, evidence-linked documents, launch draft and three recording scripts are prepared. Actual videos and transcripts remain missing. The locked prediction, result and reflection are already preserved; do not rerun that experiment.
 
 - [ ] Review and own the memo, launch post and first-person script statements; verify that they accurately represent your work and conclusions.

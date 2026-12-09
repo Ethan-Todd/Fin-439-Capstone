@@ -1,5 +1,7 @@
 # Real Purdue AI evidence: local steps
 
+**Author and project owner: Ethan Todd.**
+
 ## Set the credential locally and make one request
 
 1. Sign into [Purdue GenAI Studio](https://genai.rcac.purdue.edu). Under your avatar, open **Settings → Account → API Keys**. Create/copy a key privately. Note an actual model ID available in your account. The [official RCAC API guide](https://docs.rcac.purdue.edu/services/genai/api/) describes these settings and model access.

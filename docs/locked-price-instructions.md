@@ -1,5 +1,7 @@
 # My HD-price locked record: prepare, commit, push, then run
 
+**Author and project owner: Ethan Todd.**
+
 **Current status:** no Git repository or remote exists in this folder as of preparation. No push was attempted. No changed-price case was run. The prediction template is blank where human judgment is required. Supply a separate Capstone GitHub destination before publishing anything; do not use the original Project 1/2 repositories.
 
 ## Fixed experiment definition

@@ -1,5 +1,7 @@
 # Historical data and reuse audit
 
+**Author and project owner: Ethan Todd.**
+
 ## Source inventory
 
 The original repositories remain untouched. `evidence/reuse-manifest.json` records each copied file, source commit and SHA-256. Project 1's source working model differed from HEAD only by one leading blank line; the exact working bytes were copied and the difference disclosed. No pre-existing Capstone folder was found before creating this folder.

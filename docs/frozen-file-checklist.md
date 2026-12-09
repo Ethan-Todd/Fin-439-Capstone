@@ -1,5 +1,7 @@
 # Frozen-file checklist and access status
 
+**Author and project owner: Ethan Todd.**
+
 ## Preserved historical evidence
 
 - Prediction frozen at `95e352edffedaa14e5200832ebe87ed42bf0ec27`.

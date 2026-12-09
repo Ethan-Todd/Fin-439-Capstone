@@ -2,6 +2,8 @@ I used OpenAI Codex for coding, debugging, testing, and documentation, and Purdu
 
 This project is for educational purposes and is not investment advice.
 
+**Author and project owner: Ethan Todd.**
+
 # Video 2 — Technical overview
 
 **Recording script, not a transcript. Not yet recorded or verified against speech.**

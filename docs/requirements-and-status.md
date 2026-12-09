@@ -1,5 +1,7 @@
 # Assignment mapping — final written package
 
+**Author and project owner: Ethan Todd.**
+
 Authority: my Capstone assignment and [current student checklist](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md), checked December 9, 2026. The remote checklist overrides the stale local copy: Markdown attachments, no Edition A/B submission, and capstone video limits 6/10/8 minutes. The generic manifest template's PDF/research-evolution labels are adapted to those explicit Capstone exceptions.
 
 | Requirement | Evidence | Current boundary |

@@ -2,6 +2,8 @@ I used OpenAI Codex for coding, debugging, testing, and documentation, and Purdu
 
 This project is for educational purposes and is not investment advice.
 
+**Author and project owner: Ethan Todd.**
+
 # FIN 439 Capstone — Home Depot historical committee decision
 
 **My financial action: KEEP HD ON WATCH, 0% direct HD weight. My system verdict: DEFER approval for decision use.** I recommend historical paper validation only. This is a retrospective September 1, 2026 after-close case, not a contemporaneously issued recommendation or a live trading system.

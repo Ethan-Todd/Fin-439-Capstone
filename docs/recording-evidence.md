@@ -1,5 +1,7 @@
 # Recording evidence board
 
+**Author and project owner: Ethan Todd.**
+
 A navigation aid, not new evidence. Original linked records remain authoritative. Use this one page as the evidence screen in Videos 1 and 2; enlarge browser text before recording. Do not execute any experiment from this page.
 
 ## 1. What I reused
