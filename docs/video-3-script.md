@@ -16,7 +16,7 @@ About 5–6 minutes including scrolling; hard maximum 8:00.
 
 My financial recommendation is to keep Home Depot on watch with zero direct HD weight. My system verdict is defer approval for decision use. I am asking the committee to permit continued historical paper validation, not live investment or a change to the ETF allocation.
 
-This is a September first, twenty twenty-six historical reconstruction. The downside DCF is about two hundred twenty-one dollars per diluted share. My proposed fifteen-percent margin of safety sets the paper-review ceiling at approximately one hundred eighty-seven dollars and eighty-four cents. The inherited historical price of three hundred nineteen dollars and seventy-seven cents is above that ceiling.
+I am presenting to a simulated buy-side investment committee. This is a September first, twenty twenty-six historical reconstruction, with zero additional annual ETF cost at baseline. The downside DCF is about two hundred twenty-one dollars per diluted share. My proposed fifteen-percent margin of safety sets the paper-review ceiling at approximately one hundred eighty-seven dollars and eighty-four cents. The inherited historical price of three hundred nineteen dollars and seventy-seven cents is above that ceiling.
 
 ### Scroll to ETF reference and fixed comparisons
 
@@ -39,6 +39,10 @@ It is also distinct from the one hundred eighty-seven dollar and eighty-four cen
 The unchanged eighty-five-fifteen reference can absorb about thirty-three basis points of additional annual cost in the full eligible sample before its estimated return falls below five percent. Over the last thirty-six months, the headroom is about one hundred eighty-one basis points.
 
 Both samples pass at zero additional cost. The difference shows sensitivity to the estimation window; I would not choose the more favorable window just to justify a decision. These are arithmetic return deductions, not a simulation of turnover, taxes or annual rebalancing.
+
+### Scroll to Hypothetical downside stress
+
+In this separate development check, I show an assumed one-year equity loss of thirty-five percent with SGOV flat. The fixed eighty-five-fifteen reference then loses five point two five percent before additional costs. If SGOV also loses one percent, the portfolio loses six point one percent. These are explicit hypothetical shocks, not forecasts or maximum losses; they do not change the decision rules.
 
 ### Scroll past historical data and qualitative review to Committee decision
 

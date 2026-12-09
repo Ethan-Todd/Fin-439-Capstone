@@ -1,8 +1,10 @@
-# My HD-price locked record: prepare, commit, push, then run
+# My completed HD-price locked record — historical procedure
 
 **Author and project owner: Ethan Todd.**
 
-**Current status:** no Git repository or remote exists in this folder as of preparation. No push was attempted. No changed-price case was run. The prediction template is blank where human judgment is required. Supply a separate Capstone GitHub destination before publishing anything; do not use the original Project 1/2 repositories.
+**The designated experiment is complete. Do not rerun it.** These are the preserved procedural instructions used before the run; current evidence is in [validation](validation-and-ai-use.md).
+
+**Historical preparation status (superseded by the completed record):** no Git repository or remote exists in this folder as of preparation. No push was attempted. No changed-price case was run. The prediction template is blank where human judgment is required. Supply a separate Capstone GitHub destination before publishing anything; do not use the original Project 1/2 repositories.
 
 ## Fixed experiment definition
 

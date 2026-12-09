@@ -2,9 +2,12 @@
 
 **Author and project owner: Ethan Todd.**
 
-The app, evidence-linked documents, launch draft and three recording scripts are prepared. Actual videos and transcripts remain missing. The locked prediction, result and reflection are already preserved; do not rerun that experiment.
+The app, evidence-linked documents, required launch-post draft and recording scripts are prepared. Actual videos and transcripts remain missing. The locked prediction, result and reflection are already preserved; do not rerun that experiment.
 
-- [ ] Review and own the memo, launch post and first-person script statements; verify that they accurately represent your work and conclusions.
+- [ ] Confirm my simulated committee, 0 bp baseline cost, WATCH/0% direct HD and DEFER decisions; review the newly added hypothetical stress assumptions and the supplied scripts.
+- [ ] Complete the [two-independent-system comparison](two-system-comparison.md) and supply recoverable AI-use metadata; no missing evidence is assumed complete.
+- [ ] Ask a classmate to follow the [quick start](classmate-quick-start.md) and retain the real outcome.
+- [ ] Resolve or explicitly disclose data acquisition/redistribution gaps and supply the current Brightspace detailed rubric.
 - [ ] Rehearse and record three distinct videos with face on camera: Video 1 ≤6:00, Video 2 ≤10:00, Video 3 ≤8:00. Video 3 must begin on the running app. Follow [recording guide](recording-guide.md).
 - [ ] Upload to YouTube as Unlisted or Public and enable captions/transcripts. Supply actual URLs, runtimes and section timestamps.
 - [ ] Verify the actual spoken transcripts and substantive finance terms/numbers, then add the three `.txt` transcripts. Scripts do not substitute for transcripts.

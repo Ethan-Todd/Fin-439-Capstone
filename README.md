@@ -10,6 +10,8 @@ This project is for educational purposes and is not investment advice.
 
 The corporate component passes downside FCFF value of **$220.9860 per diluted share** into a paper-review ceiling of **$187.8381**, using my proposed 15% margin of safety. At the inherited **$319.77** price, HD does not qualify. Opening paper research requires price at/below the ceiling, the fixed **85% SGOV / 15% VOO** reference passing the **5% estimated annual return / 10% SGOV reserve** rules, and accepted current qualitative evidence. Direct HD weight remains zero even when research opens. The separate policy benchmark is **100% SGOV**; it fails the return objective. These policy choices are disclosed retrospective choices, not invented original Lab 13 requirements.
 
+My audience is a **simulated buy-side investment committee**, not a newly claimed household client. My decision date is **September 1, 2026 after the US market close**. The baseline uses **0 bp additional annual ETF cost**; this is a stated convention, not an estimate of all-in implementation costs. Fund expenses embedded in adjusted prices are not charged again.
+
 ## Clean start
 
 Use **CPython 3.14**; the original clean environment used 3.14.7. Run from the repository root:
@@ -55,4 +57,6 @@ The sample has only 59 eligible returns, later-retrieved adjusted prices do not 
 
 ## Submission package
 
-[Manifest](submission-manifest.csv), [launch-post draft](docs/launch-post.md), [Video 1 script](docs/video-1-script.md), [Video 2 script](docs/video-2-script.md), [Video 3 script](docs/video-3-script.md). Scripts are not transcripts. Videos, actual durations, final timestamp indices, captions/transcripts and logged-out access checks remain pending. Review all first-person statements before recording/submitting. See [personal submission checklist](docs/remaining-work.md). Edition A/B are not submitted. The package is not complete until the missing human/video evidence is supplied.
+[Manifest](submission-manifest.csv), [launch-post draft](docs/launch-post.md), [Video 1 script](docs/video-1-script.md), [Video 2 script](docs/video-2-script.md), [Video 3 script](docs/video-3-script.md). Scripts are not transcripts. Videos, actual durations, final timestamp indices, captions/transcripts and logged-out access checks remain pending. See [personal submission checklist](docs/remaining-work.md). Edition A/B are not submitted. Actual recordings/transcripts/access checks, the paired independent-AI comparison and a fresh-user report remain outstanding.
+
+Pre-recording evidence: [AI-use register](docs/ai-use-register.md), [two-system prompt/protocol](docs/two-system-comparison.md), [classmate quick start](docs/classmate-quick-start.md), [separate downside stress](outputs/pre-recording-development-stress.json). The baseline additional cost is 0 bp. These new development checks do not rerun or rewrite the locked record.

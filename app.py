@@ -6,13 +6,14 @@ import streamlit as st
 import engine
 import ai_review
 import committee_analysis
+import development_stress
 
 st.set_page_config(page_title='HD historical committee review',layout='wide')
-st.caption('OpenAI Codex assisted with integration, validation and draft documentation. Final analysis and decision ownership require student review.')
+st.caption('I used OpenAI Codex for coding, testing and documentation, and Purdue GenAI Studio with Gemma for qualitative review. The analysis and final decisions are mine. — Ethan Todd')
 st.caption('Educational analysis, not investment advice.')
 st.title('HD: watch or open paper research?')
-st.write('Historical committee case • September 1, 2026, after US market close • Direct HD weight: **0%**')
-st.warning('Historical baseline action: KEEP HD ON WATCH — 0% direct HD weight. System verdict: DEFER approval for decision use. Historical paper validation only.')
+st.write('For a simulated buy-side investment committee • Historical September 1, 2026, after US market close • Direct HD weight: **0%**')
+st.warning('My system verdict: DEFER approval for decision use. Historical paper validation only; current price and mandate gates are shown below.')
 
 with st.sidebar:
     st.header('Routine scenario controls')
@@ -35,8 +36,10 @@ cols=st.columns(3)
 cols[0].metric('Downside DCF / diluted share',f"${report['transfer']['value']:.2f}")
 cols[1].metric('Proposed paper-review ceiling',f"${report['decision']['review_ceiling']:.2f}")
 cols[2].metric('HD case price',f"${report['hd_price']:.2f}")
-st.caption('Ceiling = 85% × downside DCF value per diluted share. The 15% margin of safety is your proposed policy assumption, not an original Lab 13 rule.')
+st.caption('Ceiling = 85% × downside DCF value per diluted share. The 15% margin of safety is my proposed policy assumption, not an original Lab 13 rule.')
 st.write(report['price_basis'])
+st.write(f"Current controls: additional annual cost **{report['controls']['annual_cost']*10000:.0f} bp**; estimation window **{report['sample_returns_used']} returns**. Baseline uses **0 bp additional annual cost**, not a claim of free implementation.")
+st.write(f"Current price gate: **{'PASS' if report['decision']['price_qualifies'] else 'FAIL'}**; ETF mandate: **{'PASS' if report['decision']['mandate_passes'] else 'FAIL'}**. Final action below also requires accepted current qualitative evidence.")
 
 st.subheader('Corporate valuation feeds the investment gate')
 st.dataframe([{'Scenario':n,'DCF USD/diluted share':v['value_per_share'],'WACC':v['wacc'],'Terminal growth':v['terminal_growth'],'Terminal PV / EV':v['terminal_share']} for n,v in report['corporate_cases'].items()],hide_index=True)
@@ -67,6 +70,12 @@ try:
     st.download_button('Download post-run committee diagnostics',json.dumps(diagnostics,indent=2),'post-run-committee-diagnostics.json')
 except (ValueError,KeyError,OSError) as exc:
     st.error('Committee diagnostics unavailable: '+str(exc))
+
+st.subheader('Hypothetical downside stress — separate development check')
+stress=development_stress.build_stress(cost=cost/10000)
+st.dataframe([{'Scenario':name,'Portfolio scenario return':f"{v['net_scenario_return']:.2%}",'Loss per illustrative $100,000':v['loss_on_initial_100000_usd']} for name,v in stress['scenarios'].items()],hide_index=True)
+st.caption(stress['assumptions']+' '+stress['shock_origin']+' '+stress['limitation'])
+st.caption(f'Additional annual cost in this stress: {cost} bp, matching the current cost control. Historical sample/window does not change these assumed shocks.')
 
 st.subheader('Historical data cutoff')
 st.warning(f"Only {report['data']['return_count']} completed monthly returns are available in the reused file; 60 are needed for a full five-year sample. September 2026 is excluded. Current calculation uses {report['sample_returns_used']} returns.")
@@ -161,11 +170,17 @@ for reason in decision['reasons']:st.write('- '+reason)
 st.write('**System verdict: DEFER approval for decision use.**')
 st.write('Committee ask: continue paper validation; no live HD position and no ETF reallocation. Reconsider paper research only when price qualifies, the ETF reference passes and qualitative evidence is accepted. Revoke advancement if any gate fails.')
 st.subheader('What would change the decision?')
-st.write('Financial action: open paper research only if HD price is at or below the unrounded $187.8381 ceiling, the fixed ETF reference passes the 5% estimated return and 10% reserve rules, and a valid current qualitative review is accepted. A model hold cannot be overridden. Return to watch if any gate fails. Direct HD weight stays zero; paper research is not a purchase.')
+st.write(f'Financial action: open paper research only if HD price is at or below the current ceiling of ${decision["review_ceiling"]:.4f} (unrounded internally), the fixed ETF reference passes the 5% estimated return and 10% reserve rules, and a valid current qualitative review is accepted. A model hold cannot be overridden. Return to watch if any gate fails. Direct HD weight stays zero; paper research is not a purchase.')
 st.write('System verdict: reconsider DEFER only after a complete and defensibly dated data window, resolved valuation assumptions, credible allocation stability or an explicitly justified policy revision, a resolved qualitative hold, and independent clean-user reproduction. Then bring the evidence back to committee; do not automatically approve. Stop use and consider REJECT if material errors cannot be repaired.')
 with st.expander('Stopping conditions and limitations',expanded=True):
     st.write('Halt for invalid/missing data, insufficient comparison window, a nonpositive/invalid DCF, a mismatched transfer contract, or invalid portfolio inputs. Keep on watch for a failed price, mandate or qualitative gate. Defer system adoption for unresolved timing, sample, valuation and validation evidence.')
     for line in report['limitations']:
         if not line.startswith('No authenticated Purdue AI execution'):st.write('- '+line)
     st.write('- Actual failed API request, manual Gemma response, analyst correction and completed locked record are preserved in the repository. Older frozen outputs retain their original preparation-stage wording.')
-st.download_button('Download current numerical analysis',json.dumps(report,indent=2),'historical-numerical-analysis.json')
+export_report=dict(report)
+export_report['decision']=decision
+export_report['system_recommendation']='DEFER approval for decision use; historical paper validation only'
+export_report['limitations']=[line for line in report['limitations'] if not line.startswith('No authenticated Purdue AI execution')]
+export_report['presentation_note']='Current presentation export; engine context hash identifies original numerical/AI context, not this augmented export. Original locked records are unchanged.'
+export_report['post_run_development_stress']=stress
+st.download_button('Download current numerical analysis',json.dumps(export_report,indent=2),'historical-numerical-analysis.json')

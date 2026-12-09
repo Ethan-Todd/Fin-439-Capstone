@@ -14,7 +14,7 @@ About 4–5 minutes including pauses; hard maximum 6:00.
 
 ### Show section 1: What I reused
 
-My capstone joins two projects into one committee workflow. Project 1 gave me Home Depot's operating scenarios and free cash flow valuation. Project 2 gave me ETF return estimates, portfolio risk calculations and mandate checks. I reused that work rather than starting a third unrelated system.
+My capstone joins two projects for a simulated buy-side investment committee, using a historical September first, twenty twenty-six case and zero additional annual ETF cost as the baseline. Project 1 gave me Home Depot's operating scenarios and free cash flow valuation. Project 2 gave me ETF return estimates, portfolio risk calculations and mandate checks. I reused that work rather than starting a third unrelated system.
 
 The important connection is that the downside value per share becomes an input to the investment gate. The system applies my proposed fifteen-percent margin of safety, then checks the portfolio mandate and qualitative review before it can open paper research. Direct Home Depot weight stays zero.
 
@@ -43,6 +43,8 @@ My correction was to keep operating leverage as a supplementary metric. When rev
 I also challenged the suggestion that WACC or diluted share count belonged in the operating leverage ratio. Neither does. That was a financial judgment I had to make rather than accept the output because it looked structured.
 
 The saved correction did not turn the model's hold into approval. The qualitative gate remains closed. The record even retains the earlier parser failure in my saved judgment, with a separate reconciliation linking it to the later pass.
+
+The course also requires two independent system outputs on the same task. That paired comparison is still outstanding; my arithmetic tests and this one Gemma response do not substitute for it.
 
 ### Stay on section 4; finish on camera
 

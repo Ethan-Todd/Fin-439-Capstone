@@ -8,6 +8,8 @@ This project is for educational purposes and is not investment advice.
 
 My financial action is **KEEP HD ON WATCH; 0% direct HD weight.** My system verdict is **DEFER** approval for decision use; I recommend continued historical paper validation only.
 
+My audience is a **simulated buy-side investment committee**, not a newly claimed household client. My decision date is **September 1, 2026 after the US market close**. The baseline uses **0 bp additional annual ETF cost**; this is a stated convention, not an estimate of all-in implementation costs. Fund expenses embedded in adjusted prices are not charged again.
+
 | Material result | Value |
 |---|---:|
 | Historical case | September 1, 2026, after US close |

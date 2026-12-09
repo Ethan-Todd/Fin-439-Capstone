@@ -101,3 +101,10 @@ mandate=ret+1e-12>=.05 and reserve+1e-12>=.1 and portfolio['verdict']=='PASS'
 ## 8. Diagnostics added afterward
 
 Reverse DCF and cost headroom were added in commit `f9f92f5`, after the locked result commit `828e8a4`. They are separate development checks, not part of the locked prediction. [Diagnostic evidence](post-run-committee-diagnostics.md). The current financial action is WATCH with zero direct HD; the single system verdict is DEFER.
+
+
+## 9. Pre-recording additions and remaining comparison
+
+The intended audience is my simulated buy-side investment committee; the date is September 1, 2026 after close and baseline additional annual ETF cost is 0 bp. [Separate hypothetical downside stress](../outputs/pre-recording-development-stress.json) shows −5.25% for SGOV 0% / VOO −35%, and −6.10% for SGOV −1% / VOO −35%, at fixed 85/15 and no additional costs. These are developer-selected assumed shocks, not historical outcomes, predictions or maximum loss.
+
+[Two-system comparison](two-system-comparison.md) is still missing. A prepared exact prompt exists, but no two independent initial outputs and my paired assessment are claimed. [AI-use metadata](ai-use-register.md) distinguishes supported fields from missing ChatGPT/version/date history.

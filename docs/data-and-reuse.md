@@ -43,3 +43,16 @@ The new adapter validates entity, USD/share unit, decision date, metric and dilu
 | Price qualifies but ETF mandate fails | Keep HD on watch |
 | Valid-looking PASS string with return/reserve violation | Recheck scalars; block advancement |
 | Stale or unsupported AI response | Reject review; analyst gate remains closed |
+
+## Retrieval, availability and redistribution evidence
+
+| Data | Observation / reporting label | Availability or retrieval evidence | Remaining gap |
+|---|---|---|---|
+| Yahoo ETF monthly adjusted prices | Monthly period starts; last included label 2026-08-01 represents August completed through 2026-08-31 | Retained JSON has provider chart metadata; inherited Project 2 narrative says verification October 22. Current hashes and date-by-date reconciliation verify retained bytes, not original acquisition time. | No independently logged original request/response acquisition timestamp; metadata market time is not a download timestamp. September vintage/revisions not established. |
+| September 2026 ETF bar | Label 2026-09-01 | Explicitly excluded before estimation; full month was not complete at decision date | Removing the future period does not prove the remaining adjusted values were available then. |
+| HD $319.77 | Inherited September 1, 2026 close | Project 1 audit identifies Yahoo and cross-check narrative | Saved exchange-quality timestamped close and independent original retrieval receipt absent. |
+| Filing and ERP inputs | Period/filing dates retained in source audit | Source paths and hashes retained; ERP files explicitly downloaded October 19 | Filing release timing and later retrieval are different facts; no backdated possession claim. |
+
+No saved file supplies a redistribution license for the Yahoo series or third-party workbook. Attribution and public download access are not evidence of permission to republish. The provider's [general terms](https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html) and [market-data help page](https://help.yahoo.com/kb/finance-for-web/SLN2311.html) were attempted in this audit but were not accessible through the browsing tool; no legal conclusion is asserted. Community/privacy pages do not establish a historical-price redistribution license. I need the applicable provider permission/terms or an approved course distribution route before representing redistribution as cleared. The audit preserved existing evidence rather than deleting or relabelling it.
+
+This project contains no new fetched price data from this audit. Later availability evidence, if obtained, must be recorded separately and cannot make the original case point-in-time safe retroactively.

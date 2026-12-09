@@ -14,7 +14,7 @@ About 5–6 minutes including scrolling; hard maximum 10:00.
 
 ### Screen 1 — live app: top metrics and corporate valuation
 
-This is a Python and Streamlit application for a historical September first, twenty twenty-six committee decision. The interface combines an operating valuation with an investment mandate. It does not authorize buying Home Depot.
+This is a Python and Streamlit application for a simulated buy-side committee using a historical September first, twenty twenty-six decision date. My baseline assumes zero additional annual ETF cost, not free implementation. The interface combines an operating valuation with an investment mandate. It does not authorize buying Home Depot.
 
 The corporate engine starts with the reused operating scenarios and forecasts free cash flow to the firm. It discounts those cash flows and terminal value, then uses the debt, cash and diluted-share bridge to calculate value per share.
 

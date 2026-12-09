@@ -1,0 +1,46 @@
+{
+  "scope": "Post-run development stress; separate from locked price case, cross-component test and allocation stability",
+  "weights": {
+    "SGOV": 0.85,
+    "IEF": 0.0,
+    "LQD": 0.0,
+    "VOO": 0.15
+  },
+  "assumptions": "One-year hypothetical total returns including distributions; fixed initial 85/15 weights, no intra-year trades or rebalancing, no leverage, zero IEF/LQD/direct HD. Linear initial-weight return less annual cost; no taxes. $100,000 is an illustrative normalization, not an actual account.",
+  "shock_origin": "Developer-selected diagnostic shocks, not historical observations, forecasts, probabilities or a new client mandate.",
+  "limitation": "These scenarios are not maximum loss, VaR, drawdown paths or proof of capital preservation; SGOV is not risk-free. No decision gate or allocation is changed.",
+  "scenarios": {
+    "Equity shock: -20%; SGOV flat": {
+      "sgov_total_return": 0.0,
+      "voo_total_return": -0.2,
+      "annual_cost": 0.0,
+      "gross_scenario_return": -0.03,
+      "net_scenario_return": -0.03,
+      "loss_on_initial_100000_usd": 3000.0
+    },
+    "Equity shock: -35%; SGOV flat": {
+      "sgov_total_return": 0.0,
+      "voo_total_return": -0.35,
+      "annual_cost": 0.0,
+      "gross_scenario_return": -0.0525,
+      "net_scenario_return": -0.0525,
+      "loss_on_initial_100000_usd": 5250.0
+    },
+    "Equity shock: -50%; SGOV flat": {
+      "sgov_total_return": 0.0,
+      "voo_total_return": -0.5,
+      "annual_cost": 0.0,
+      "gross_scenario_return": -0.075,
+      "net_scenario_return": -0.075,
+      "loss_on_initial_100000_usd": 7500.0
+    },
+    "Joint shock: SGOV -1%; equities -35%": {
+      "sgov_total_return": -0.01,
+      "voo_total_return": -0.35,
+      "annual_cost": 0.0,
+      "gross_scenario_return": -0.061,
+      "net_scenario_return": -0.061,
+      "loss_on_initial_100000_usd": 6100.0
+    }
+  }
+}

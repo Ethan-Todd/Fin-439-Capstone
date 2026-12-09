@@ -1,0 +1,214 @@
+{
+  "checked_at_utc": "2026-12-09T22:40:51.501259+00:00",
+  "scope": "Post-run development audit; original locked result read only; no designated rerun",
+  "baseline_cost_bps": 0,
+  "baseline_prices": {
+    "hd": 319.77,
+    "downside_per_share": 220.98600088743962,
+    "review_ceiling": 187.83810075432368
+  },
+  "reference": {
+    "weights": {
+      "SGOV": 0.85,
+      "IEF": 0.0,
+      "LQD": 0.0,
+      "VOO": 0.15
+    },
+    "gross_estimated_return": 0.05332329444650688,
+    "annual_cost": 0.0,
+    "net_estimated_return": 0.05332329444650688,
+    "volatility": 0.02470562673308218,
+    "reserve_weight": 0.85,
+    "verdict": "PASS",
+    "violated_rules": []
+  },
+  "comparison_verdicts": {
+    "85/15 paper reference": {
+      "return": 0.05332329444650688,
+      "verdict": "PASS",
+      "violations": []
+    },
+    "100% SGOV policy benchmark": {
+      "return": 0.037178659776174586,
+      "verdict": "FAIL",
+      "violations": [
+        "Estimated annual return below 5%"
+      ]
+    },
+    "Equal weight": {
+      "return": 0.04232901283495209,
+      "verdict": "FAIL",
+      "violations": [
+        "Estimated annual return below 5%"
+      ]
+    },
+    "Inverse volatility (fixed eligible full sample)": {
+      "return": 0.03563260938234264,
+      "verdict": "FAIL",
+      "violations": [
+        "Estimated annual return below 5%"
+      ]
+    }
+  },
+  "stability": {
+    "full_eligible_optimum": {
+      "weights": {
+        "SGOV": 0.85,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VOO": 0.15
+      },
+      "expected_return": 0.05332329444650688,
+      "volatility": 0.02470562673308218,
+      "reserve_eligible_weight": 0.85
+    },
+    "last_36_optimum": {
+      "weights": {
+        "SGOV": 0.95,
+        "IEF": 0.0,
+        "LQD": 0.0,
+        "VOO": 0.05
+      },
+      "expected_return": 0.05261253052753902,
+      "volatility": 0.0069838945735239315,
+      "reserve_eligible_weight": 0.95
+    },
+    "largest_weight_change": 0.09999999999999999,
+    "passes_five_point_condition": false
+  },
+  "timing": {
+    "cutoff": "2026-09-01 after US market close (date-level reconstruction, not intraday proof)",
+    "first_month_label": "2021-09-01",
+    "last_complete_month_label": "2026-08-01",
+    "last_complete_period_end": "2026-08-31",
+    "price_count": 60,
+    "return_count": 59,
+    "excluded_month_labels": [
+      "2026-09-01"
+    ],
+    "five_year_requirement_satisfied": false,
+    "original_sha256": "600b080f99353ef49334eeb0a25af10586b89659692c4ee7a08de420fbbac961",
+    "filtered_sha256": "0617b504d1e7a53127591e51f0a622fb68518fbc4658f286faebdd3a8cc37019",
+    "availability": "Period-complete reconstruction using later-retrieved adjusted prices; not a September 1 vintage archive."
+  },
+  "locked_read_only": {
+    "before": {
+      "action": "KEEP HD ON WATCH",
+      "direct_HD_weight": 0.0,
+      "price_qualifies": false,
+      "mandate_passes": true,
+      "qualitative_accepted": false,
+      "review_ceiling": 187.83810075432368,
+      "reasons": [
+        "HD price exceeds proposed paper-review ceiling",
+        "Qualitative evidence review not accepted by analyst"
+      ],
+      "meaning": "Paper research only; no HD purchase, no change to ETF reference, no live capital authorization."
+    },
+    "after": {
+      "action": "KEEP HD ON WATCH",
+      "direct_HD_weight": 0.0,
+      "price_qualifies": false,
+      "mandate_passes": true,
+      "qualitative_accepted": false,
+      "review_ceiling": 187.83810075432368,
+      "reasons": [
+        "HD price exceeds proposed paper-review ceiling",
+        "Qualitative evidence review not accepted by analyst"
+      ],
+      "meaning": "Paper research only; no HD purchase, no change to ETF reference, no live capital authorization."
+    },
+    "after_price": 270
+  },
+  "cross_component_reconciles": true,
+  "post_run_diagnostics_reconcile": true,
+  "uniform_expected_return_haircuts_at_zero_cost": {
+    "-0.0025": {
+      "net_estimated_return": 0.05082329444650688,
+      "verdict": "PASS"
+    },
+    "-0.005": {
+      "net_estimated_return": 0.04832329444650688,
+      "verdict": "FAIL"
+    }
+  },
+  "stress": {
+    "scope": "Post-run development stress; separate from locked price case, cross-component test and allocation stability",
+    "weights": {
+      "SGOV": 0.85,
+      "IEF": 0.0,
+      "LQD": 0.0,
+      "VOO": 0.15
+    },
+    "assumptions": "One-year hypothetical total returns including distributions; fixed initial 85/15 weights, no intra-year trades or rebalancing, no leverage, zero IEF/LQD/direct HD. Linear initial-weight return less annual cost; no taxes. $100,000 is an illustrative normalization, not an actual account.",
+    "shock_origin": "Developer-selected diagnostic shocks, not historical observations, forecasts, probabilities or a new client mandate.",
+    "limitation": "These scenarios are not maximum loss, VaR, drawdown paths or proof of capital preservation; SGOV is not risk-free. No decision gate or allocation is changed.",
+    "scenarios": {
+      "Equity shock: -20%; SGOV flat": {
+        "sgov_total_return": 0.0,
+        "voo_total_return": -0.2,
+        "annual_cost": 0.0,
+        "gross_scenario_return": -0.03,
+        "net_scenario_return": -0.03,
+        "loss_on_initial_100000_usd": 3000.0
+      },
+      "Equity shock: -35%; SGOV flat": {
+        "sgov_total_return": 0.0,
+        "voo_total_return": -0.35,
+        "annual_cost": 0.0,
+        "gross_scenario_return": -0.0525,
+        "net_scenario_return": -0.0525,
+        "loss_on_initial_100000_usd": 5250.0
+      },
+      "Equity shock: -50%; SGOV flat": {
+        "sgov_total_return": 0.0,
+        "voo_total_return": -0.5,
+        "annual_cost": 0.0,
+        "gross_scenario_return": -0.075,
+        "net_scenario_return": -0.075,
+        "loss_on_initial_100000_usd": 7500.0
+      },
+      "Joint shock: SGOV -1%; equities -35%": {
+        "sgov_total_return": -0.01,
+        "voo_total_return": -0.35,
+        "annual_cost": 0.0,
+        "gross_scenario_return": -0.061,
+        "net_scenario_return": -0.061,
+        "loss_on_initial_100000_usd": 6100.0
+      }
+    }
+  },
+  "exact_manual_prompt_and_response_verified": true,
+  "original_record_sha256_verified": {
+    "evidence/ai/gemma-response-14b6e5e53480422b9cf89ead69f193d9.txt": "4e70e759ee6e811ea4380a43b558ec32d5e7f884a6328b227efd71a8e884e1f3",
+    "evidence/ai/judgment-reconciliation-2026-12-09.json": "e35e7d1b24128910f3de09886030cb977c36d6ac478569d1958a266c8ad2d52a",
+    "evidence/ai/manual-prompt-14b6e5e53480422b9cf89ead69f193d9.txt": "233ac51127adbd8ae469203cf02a255cff50c20a1f00824e31bc775a262c260f",
+    "evidence/ai/revalidation-14b6e5e53480422b9cf89ead69f193d9-20261208T161233378896Z.json": "3349cb297bca7a0f4ae4e859a01aeb8038746495090326e7f74e2c75870e0ca7",
+    "evidence/ai/review-0472fdf49e8b4adfbf9ad4f7cc69caf1.json": "746a791b941b5cbae977a513ad0d2a15330cd398bcc34d434eaf6da10d3c660b",
+    "evidence/ai/review-14685a0d10224126be2426aac41255c4.json": "d5a6cac458679762b96432a2faf2657c47076264e0c7c14a0a4d41e51c0409f3",
+    "evidence/ai/review-14b6e5e53480422b9cf89ead69f193d9.json": "062f7c69a13bef6a56aa1f607b425a2a95627a871e3f686a05b5d1784aab691c",
+    "evidence/ai/review-25a6fe62c19d4a02821a6dca1ae2bee0.json": "26e3b997e8fec36b73d4b0e34919ff2b46bc49eed71a94fa26fb9c2ae931b7b3",
+    "evidence/project1/01_base_year_reconciliation.md": "5fb3cf1abe4e8df5b833c5ecf8629d4448e4ac1112e49c002f285b61020ded23",
+    "evidence/project1/03_valuation_basis.md": "b1ce5d3e61e9a0176b66ebff6ec3ac7982b2b6304230291e32b9105c9f969a1b",
+    "evidence/project1/05_part3_visible_output.txt": "1c74d5025ccb918df5342ee5cde9f6ce9c27a4d170cda550d913805c9da2d744",
+    "evidence/project1/13_source_consistency_audit.md": "34593310caa7c350e56f4760ccfde83008d67e255248a414e95873066469c658",
+    "evidence/project1/23_erp_evidence.md": "6089028b1e04afba315ee59f2a29c4c78f37843bbd30a45dda8c12abe8989767",
+    "evidence/project1/part3_analysis.py": "5353853240ec17eb8634cd6dd4129d322c57f9f104d7a229c52836927d5915c7",
+    "evidence/project1/source_evidence/Damodaran_ERPbymonth_downloaded_2026-10-19.xlsx": "56605b608bad9fb49b24206954b3b38eedb364ebee0cc2663e5020e28449cc9f",
+    "evidence/project1/source_evidence/Damodaran_home_downloaded_2026-10-19.html": "755ad4d972431c7852bc0a723630d86cbfc84b14febb259858d1938458c0e0c7",
+    "evidence/project2/price_sources/yahoo_IEF_monthly_2021-09_to_2026-09.json": "9e65e2a6294f1a321e44d09d232f43f8cb81b192d81c38afadb75839e025a6b4",
+    "evidence/project2/price_sources/yahoo_LQD_monthly_2021-09_to_2026-09.json": "0e6cd99beca6c6885c5fe19a4dea2d76267c01a67d1b965fea1b8e0977b27c1b",
+    "evidence/project2/price_sources/yahoo_SGOV_monthly_2021-09_to_2026-09.json": "9a82c4dd83c3cf1674770f449928a577533d5d3f28bb8a648fdf7ba7ab01234c",
+    "evidence/project2/price_sources/yahoo_VOO_monthly_2021-09_to_2026-09.json": "b9f706604c38ad288ed5155b4b4191aeef0343ae65451347df6670938af7c211",
+    "evidence/project2/project_2_mandate.md": "09caba444d56934b82528f6f3c135a3c0c85d192b9d068681bbc5e3898c9d168",
+    "evidence/reuse-manifest.json": "dbc76265618158977c5615525097d32e6f253a1858d6a35c11ac162f10b6069a",
+    "docs/locked-price-prediction.json": "19dcdc491aaa45e1bc262f9c974db1397fbf88fe37b91a4310f2876c5f1a8626",
+    "docs/locked-price-provenance.json": "a7f7111b14fb7e7c1fdd54e419613c8766a4462614e0bd8a0405e454096452ec",
+    "docs/locked-price-reflection.json": "ee9fd40ab0d869d86045adcbb25e0e123a041c92b1d4a23f631f165e9c58c1c6",
+    "outputs/locked-price-attempt.json": "d2d488e81486b925b597ab395d978ff12c06a3eb10796c107440c01661daf1ec",
+    "outputs/locked-price-result.json": "ec137e29f01b91dfac68071ff80d59a2d7dd0fda41ebc17431ca261f4d167243",
+    "outputs/locked-price-verification.json": "e6a802c203dacb7328464d647782ced226410688b1e8317ebf20acaa820a7654",
+    "engine.py": "61a0d81f6679a427ba9c31ca930c2f65c97830eaa07f20e787a42e35f5e988c6",
+    "run_locked_price_test.py": "66581bdd894e6cd42ee8fe7cc8694695da539466ad44ed8fc97200d1bdf2ed4d"
+  }
+}

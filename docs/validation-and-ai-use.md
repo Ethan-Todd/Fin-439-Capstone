@@ -52,10 +52,6 @@ README commands are the reproduction route. `python verify.py` reruns routine ch
 
 Synthetic AI guard fixtures are authored engineering inputs, not actual model outputs. Schema and quotation membership do not prove semantic correctness. [AI protocol](ai-protocol.md) explains preservation of rejected outputs, manual failure evidence and my acceptance. The actual failure, manual response and my judgment now appear in the evidence chain below. Manual provenance remains self-attested.
 
-## Locked Changed-Input Record — preparation history (superseded below)
-
-I expressly prohibited running it yet. A blank price-only template and guarded runner are now prepared, but no human prediction has been filled in and no designated run has occurred. At that preparation stage, I needed to choose and write my own material end-to-end change with AI closed, commit/push before execution, and preserve exact input values, predicted and actual effects, reconciliation and chronology. The existing routine tests are already executed and disclosed; do not represent them as an unrun locked case. The prior Project 2 prediction is not a Capstone prediction.
-
 ## Submission status
 
 The supplied assignment and current student checklist govern: Markdown docs, three new face-on-camera YouTube videos (6/10/8-minute limits), transcripts, launch-post draft and manifest with AI file/function pointer. Edition A/B are not submitted. The Capstone repository, locked record and launch-post draft now exist. New videos, actual transcripts, final durations/access verification and my final package review remain pending. See [remaining work](remaining-work.md).
@@ -100,12 +96,6 @@ My saved reasoning and correction exactly match the quoted text in the preceding
 
 **Important distinction:** the human record did not itself reference the separate passing revalidation. This new reconciliation supplies that link without changing history. The human record contains the old parser's failure; the cause of that stale result was not independently observed. Gemma's original `assessment` is `hold_review`. The software guard PASS is not semantic acceptance and does not change that hold or the saved `qualitative_gate_accepted: false`. My correction is genuine supplied evidence of challenging the AI; no new approval is inferred.
 
-## Price-only locked exercise preparation — historical status
-
-[Blank prediction](locked-price-prediction.json), [commit-before-run instructions](locked-price-instructions.md), and `run_locked_price_test.py` are prepared. The changed price, predicted output, expected decision effect and reasoning are blank. The current saved qualitative gate is frozen as false; this preparation does not manufacture a new approval, override the model hold, or run any changed-price case. No Git repository or remote was present at preparation time.
-
-Preparation checks: [four passing guard tests](../outputs/locked-preparation-checks.txt) cover blank prediction refusal, execution attestation, missing Git repository, and refusal to repeat a recorded attempt. These tests do not execute a changed-price financial case.
-
 ## Completed price-only execution and my reflection — December 9, 2026
 
 This section supersedes the earlier preparation-stage statements that the prediction was blank and no designated run existed. The original evidence is retained verbatim.
@@ -148,4 +138,29 @@ My current financial action is KEEP HD ON WATCH, 0% direct HD weight; my single 
 
 The $270 experiment is the locked record. The reverse DCF and cost-headroom calculations were added afterward as development diagnostics; they were not forecast in that prediction. [Post-run diagnostic evidence](post-run-committee-diagnostics.md) and [final package checks](../outputs/submission-package-checks.txt) are separate from the locked result. The stale blank-template unit test was repaired to construct a synthetic blank fixture without editing the real prediction or invoking the runner's execution path.
 
-Codex assisted with the final documents, recording scripts, UI wording and tests on December 9, 2026. Scripts are unrecorded drafts, not verified transcripts or evidence that I have already presented them. The current checklist was checked against the course's GitHub version; its Capstone exceptions require Markdown attachments, no Edition A/B submission, and 6/10/8-minute maximum videos. [Checklist](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md).
+Codex assisted with the final documents, recording scripts, UI wording and tests on December 9, 2026. Scripts are recording aids, not actual transcripts or evidence of a recording. The current checklist was checked against the course's GitHub version; its Capstone exceptions require Markdown attachments, no Edition A/B submission, and 6/10/8-minute maximum videos. [Checklist](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md).
+
+## Pre-recording evidence review
+
+My intended audience is a **simulated buy-side investment committee**, acting on a retrospective **September 1, 2026 after-close** case. I do not claim a real household mandate: the couple/retirement description belongs to the preserved Project 2 source, and no original Lab 13 submission was independently supplied. My capstone reuses its numerical rules. Baseline additional annual ETF cost is explicitly **0 basis points**; this is a scenario convention, not a claim that implementation is free. Historical fund expenses already embedded in adjusted prices are not deducted twice.
+
+The five checks answer different questions:
+
+| Check | What changes / is tested | Result and actual blocker |
+|---|---|---|
+| Locked price record | Only HD price $319.77 → $270 | Price gate fails in both; qualitative gate is held closed. ETF numerical checks pass. WATCH is unchanged. |
+| Cross-component development test | Qualifying $178.45 price, synthetic qualitative acceptance; cost 0 → 200 bp | Price passes; added cost makes return 3.3323%, so ETF mandate vetoes research. |
+| Allocation stability | Full eligible 59-return optimum versus 36-return optimum | 85/15 → 95/5, maximum 10 percentage-point weight shift exceeds 5 points. This blocks system adoption; it is not a coded price-research gate or the locked input. |
+| Reverse DCF / cost headroom | Separate diagnostics added after locked execution | Implied growth with fixed Base assumptions; cost headroom for fixed 85/15 under two windows, not realized performance. |
+| Downside stress | Separate hypothetical one-year asset total-return shocks | With SGOV 0% and VOO −35%, fixed 85/15 loses 5.25%; joint SGOV −1%/VOO −35% loses 6.10%, at 0 bp additional cost. This is not maximum loss, probability or a historical drawdown. |
+
+[Stress assumptions and reproducible output](../outputs/pre-recording-development-stress.json), [40 passing tests](../outputs/pre-recording-tests.txt), [claims verification](../outputs/pre-recording-claims.json). These post-run checks do not rerun the locked experiment. `development_stress.py` is separate from the decision engine; it changes no rule or allocation. There is no validated numerical maximum-loss limit in the mandate, so no risk-limit PASS is invented.
+
+[AI-use register and key prompts](ai-use-register.md) now identify supported metadata and gaps. [Independent two-system protocol](two-system-comparison.md) remains **incomplete** until two real, independent outputs and my comparison are supplied. Codex code plus one Gemma response is not that comparison. The course syllabus requires it across assignments; it is additional to the capstone's load-bearing Purdue component.
+
+[Data and reuse audit](data-and-reuse.md) distinguishes period labels, period completion, retrieval narrative and unavailable acquisition timestamps. Redistribution permission is not established. [Clean-checkout record](../outputs/pre-recording-clean-checkout.json) describes an agent-executed isolated installation; it is not a fresh-human-user result. [Classmate quick start](classmate-quick-start.md) provides a short independent trial and asks for the actual first failure or success.
+
+
+The full-sample reference has only 33.2329 bp of annual estimated-return buffer at zero additional cost. A separate uniform 25 bp expected-return haircut leaves 5.0823% (PASS); a 50 bp haircut leaves 4.8323% (FAIL). The same buffer must cover any combination of overestimated return and additional annual cost; it is not two independent cushions. These are development sensitivities, not forecasts or automatic reallocation rules. [Saved calculations](../outputs/pre-recording-claims.json).
+
+The pre-recording audit also changed saved-response ordering from file modification time to retained interaction/save timestamps. A clean Git checkout does not preserve original filesystem modification times; the new order keeps the intended latest saved manual response consistent without altering any evidence file.

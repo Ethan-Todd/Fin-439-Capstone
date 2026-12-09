@@ -156,11 +156,13 @@ def request_purdue(report,evidence_dir=None):
 def saved_records(directory=None):
     directory=Path(directory) if directory is not None else EVIDENCE_DIR
     result=[]
-    for p in sorted(directory.glob('review-*.json'),key=lambda p:p.stat().st_mtime,reverse=True):
+    for p in sorted(directory.glob('review-*.json')):
         try:
             r=json.loads(p.read_text())
             if r.get('route') in ('Purdue GenAI Studio API','Purdue manual fallback'):result.append(r)
         except (ValueError,OSError):continue
+    # Git checkout times are not evidence interaction times.
+    result.sort(key=lambda r:r.get('recorded_at_utc',r.get('completed_at_utc',r.get('requested_at_utc',''))),reverse=True)
     return result
 
 

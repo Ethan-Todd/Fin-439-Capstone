@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-12-09T22:41:44.948900+00:00",
+  "feedback_pdf_sha256": "4284528f8f810b6db61b67e35fe24e80430867e3b4691cd060e62c2b05d2f681",
+  "feedback_usage": "Read all three pages; used issue categories as audit checklist. Original private feedback and grades not copied into submission.",
+  "syllabus_url": "https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/syllabus/FIN43900-Fall2026-syllabus.pdf",
+  "syllabus_sha256": "cff9a4cacd87fa40482e85975677940cd883b0df68e62d0f19952e4216405931",
+  "syllabus_pages_used": [
+    10,
+    16
+  ],
+  "course_tree_sha": "ba2bc0d7a946889a39fd5af02a8beca31020bfc4",
+  "detailed_rubric_status": "Referenced analytic rubric absent from public tree; current Brightspace exact descriptors not supplied",
+  "two_system_requirement": "Applies under syllabus page 16; two same-task independent outputs not yet saved",
+  "ownership_confirmation": "Requested in chat; not inferred for newly added developer-selected stresses",
+  "original_evidence_status": "Hash checked against submission-evidence-preservation.json; originals unchanged"
+}
