@@ -8,6 +8,9 @@ import run_locked_price_test as runner
 class LockedPreparationTests(unittest.TestCase):
     def test_blank_template_refuses_and_does_not_touch_git(self):
         p=json.loads((runner.ROOT/runner.PREDICTION).read_text())
+        # Blank synthetic fixture; never require or modify the completed human prediction.
+        p['new_value']=None
+        for key in ['expected_output_direction','expected_decision_effect','finance_reasoning']:p[key]=''
         self.assertIsNone(p['new_value'])
         for key in ['expected_output_direction','expected_decision_effect','finance_reasoning']:
             self.assertEqual(p[key],'')

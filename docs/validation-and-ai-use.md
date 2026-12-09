@@ -1,3 +1,7 @@
+I used OpenAI Codex for coding, debugging, testing, and documentation, and Purdue GenAI Studio with Gemma for qualitative scenario review. The analysis and final decisions are mine.
+
+This project is for educational purposes and is not investment advice.
+
 # Capstone validation and AI use
 
 <!-- AI_EVIDENCE_STATUS -->
@@ -6,7 +10,7 @@ Latest recorded AI evidence: original response and student judgment are linked i
 
 ## Scope
 
-Routine AI-assisted capstone validation, separate from all earlier project records. No new locked prediction has been written and no designated locked experiment has been run. The source projects are preserved. [Verification JSON](../outputs/verification.json) records actual execution, versions, file hashes, command results and durations; [test log](../outputs/test-results.txt) contains individual test outcomes. No claim of human cold-user testing is made.
+Capstone validation includes routine development tests and a separately committed, executed locked price experiment with the student reflection linked below. Earlier preparation sections are retained as labelled history. The source projects are preserved. [Verification JSON](../outputs/verification.json) records actual execution, versions, file hashes, command results and durations; [test log](../outputs/test-results.txt) contains individual test outcomes. No claim of human cold-user testing is made.
 
 ## Highest-risk claims and checks
 
@@ -28,7 +32,7 @@ The source estimates are recomputed from 59 eligible returns; old Project 2 retu
 
 The app exposes operating-growth and WACC shifts, ETF estimate shifts, a 36-return window, hypothetical price and additional annual costs. Tests check monotonic valuation effects, fixed comparison weights and hard reserve/return gates. Inputs are explicitly hypothetical, not forecasts or new client rules. The actual cross-component stress is retained in [JSON](../outputs/cross-component-test.json). Window stability is recalculated in [analysis](../outputs/historical-analysis.json), with a ten-point shift and a failed five-point condition.
 
-Halt on invalid data, interface or financial inputs. Keep on watch on a failed price, mandate or qualitative gate. Defer system adoption for the incomplete five-year sample, unresolved point-in-time evidence, stability failure, provisional valuation inputs, remaining AI-review hold and missing locked record. Passing a rule does not establish suitability.
+Halt on invalid data, interface or financial inputs. Keep on watch on a failed price, mandate or qualitative gate. Defer system adoption for the incomplete five-year sample, unresolved point-in-time evidence, stability failure, provisional valuation inputs, remaining AI-review hold. Passing a rule does not establish suitability.
 
 ## Cold installation and reproducibility
 
@@ -52,7 +56,7 @@ The user expressly prohibited running it yet. A blank price-only template and gu
 
 ## Submission status
 
-The supplied assignment and current student checklist govern: Markdown docs, three new face-on-camera YouTube videos (6/10/8-minute limits), transcripts, launch-post draft and manifest with AI file/function pointer. Edition A/B are not submitted. No GitHub destination, new videos/transcripts, launch post, human locked record or final ownership confirmation exists in this capstone package. None is marked complete. See [remaining work](remaining-work.md).
+The supplied assignment and current student checklist govern: Markdown docs, three new face-on-camera YouTube videos (6/10/8-minute limits), transcripts, launch-post draft and manifest with AI file/function pointer. Edition A/B are not submitted. The Capstone repository, locked record and launch-post draft now exist. New videos, actual transcripts, final durations/access verification and final student package review remain pending. See [remaining work](remaining-work.md).
 
 ## AI-evidence workflow extension
 
@@ -135,3 +139,11 @@ The student's own reconciliation is in the linked reflection, not substituted wi
 ## Post-run development upgrade
 
 [Reverse DCF and ETF cost-headroom evidence](post-run-committee-diagnostics.md) documents the reused Project 1 solver, actual outputs, six new passing tests and 17 regression checks. These checks occurred after the locked experiment and do not replace or rerun it. Original locked records and decision rules are preserved.
+
+## Final package status and current verdict
+
+Current financial action is KEEP HD ON WATCH, 0% direct HD weight; the single system verdict is **DEFER**. [Memo](decision-memo.md) states separate reversal triggers. Earlier “REVISE / DEFER” labels in frozen numerical evidence are historical; the current committee presentation resolves that ambiguity without rewriting originals.
+
+The $270 experiment is the locked record. The reverse DCF and cost-headroom calculations were added afterward as development diagnostics; they were not forecast in that prediction. [Post-run diagnostic evidence](post-run-committee-diagnostics.md) and [final package checks](../outputs/submission-package-checks.txt) are separate from the locked result. The stale blank-template unit test was repaired to construct a synthetic blank fixture without editing the real prediction or invoking the runner's execution path.
+
+Codex assisted with the final documents, recording scripts, UI wording and tests on December 9, 2026. Scripts are unrecorded drafts, not verified transcripts or evidence that the student has already presented them. The current checklist was checked against the course's GitHub version; its Capstone exceptions require Markdown attachments, no Edition A/B submission, and 6/10/8-minute maximum videos. [Checklist](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md).

@@ -1,15 +1,24 @@
-item,required,local_path,github_or_video_url,duration,timestamp_index,access_verified,frozen_commit,status
-Research evolution,no,,,,,no,,Edition A/B kept privately; not submitted
-Repository,yes,,https://github.com/Ethan-Todd/Fin-439-Capstone,,,no,,Destination selected; initial publication contains blank locked prediction
-Visible executed output,yes,outputs/historical-analysis.md,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/outputs/historical-analysis.md,,,no,,Executed routine historical result
-Decision memo,yes,docs/decision-memo.md,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/decision-memo.md,,,no,,Draft; student ownership review pending
-Validation and AI use,yes,docs/validation-and-ai-use.md,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/validation-and-ai-use.md,,,no,,"Failed API attempt, manual response, revalidation and student correction recorded; locked record incomplete"
-Video 1,yes,,,,,no,,MISSING; maximum 6:00; actual duration/index/access unknown
-Transcript Video 1,yes,,,,,no,,MISSING; actual spoken transcript required
-Video 2,yes,,,,,no,,MISSING; maximum 10:00; actual duration/index/access unknown
-Transcript Video 2,yes,,,,,no,,MISSING; actual spoken transcript required
-Video 3,yes,,,,,no,,MISSING; maximum 8:00; actual duration/index/access unknown
-Transcript Video 3,yes,,,,,no,,MISSING; actual spoken transcript required
-Optional deployment,no,,,,,no,,Not deployed
-Launch-post draft,yes,docs/launch-post.md,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/launch-post.md,,,no,,MISSING; approximately 800 words; publishing optional
-AI-component pointer,yes,ai_review.py,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/ai_review.py,,,no,,request_purdue; validate_review; accepted_review; actual failed API and manual fallback evidence linked in validation document
+item,required,location_or_url,title,duration_or_as_of,timestamp_index,access_checked,frozen_or_commit_id,notes
+Research evolution,no,,,,,PENDING instructional-team access check,Not applicable,Not submitted: explicit Capstone Edition A/B exception
+Repository,yes,https://github.com/Ethan-Todd/Fin-439-Capstone,FIN 439 Capstone — HD integrated committee system,,,PENDING instructional-team access check,PENDING final submission freeze,GitHub diagnostics commit verified; latest written package follows separately; no claim of logged-out access
+Visible executed output,yes,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/committee-summary.md,Current committee result,Historical 2026-09-01,,PENDING instructional-team access check,PENDING final submission freeze,Summary links unaltered locked outputs and post-run diagnostics
+Decision memo,yes,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/decision-memo.md,Financial action WATCH; system verdict DEFER,,,PENDING instructional-team access check,PENDING final submission freeze,Attach same Markdown to Brightspace
+Validation and AI use,yes,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/validation-and-ai-use.md,"Validation, AI challenge and Locked Changed-Input Record",,,PENDING instructional-team access check,PENDING final submission freeze,Attach same Markdown to Brightspace; original records linked
+Video 1,yes,,How I built it with AI,PENDING actual duration,PENDING actual section timestamps,PENDING logged-out playback,PENDING final submission freeze,PENDING recording and YouTube URL; maximum 6:00; face on camera
+Transcript Video 1,yes,,Actual spoken transcript — Video 1,,,PENDING instructional-team access check,PENDING final submission freeze,PENDING actual transcript; location/link intentionally blank; script is not a transcript
+Video 2,yes,,Technical overview,PENDING actual duration,PENDING actual section timestamps,PENDING logged-out playback,PENDING final submission freeze,PENDING recording and YouTube URL; maximum 10:00; face on camera
+Transcript Video 2,yes,,Actual spoken transcript — Video 2,,,PENDING instructional-team access check,PENDING final submission freeze,PENDING actual transcript; location/link intentionally blank; script is not a transcript
+Video 3,yes,,Committee presentation,PENDING actual duration,PENDING actual section timestamps,PENDING logged-out playback,PENDING final submission freeze,PENDING recording and YouTube URL; maximum 8:00; face on camera; opens on live app
+Transcript Video 3,yes,,Actual spoken transcript — Video 3,,,PENDING instructional-team access check,PENDING final submission freeze,PENDING actual transcript; location/link intentionally blank; script is not a transcript
+Optional deployed output,no,,,,,PENDING instructional-team access check,Not applicable,Not deployed; run locally using README
+Launch-post draft,yes,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/launch-post.md,One committee decision from two finance projects,,,PENDING instructional-team access check,PENDING final submission freeze,Approximately 800 words; attach same Markdown; publishing optional
+AI-component pointer,yes,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/ai_review.py,Load-bearing qualitative review,,,PENDING instructional-team access check,PENDING final submission freeze,request_purdue; make_prompt; validate_review; save_manual_response; accepted_review. Actual API failure/manual challenge linked in validation record
+Locked prediction,yes,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/95e352edffedaa14e5200832ebe87ed42bf0ec27/docs/locked-price-prediction.json,Human-supplied price prediction,,,PENDING instructional-team access check,95e352edffedaa14e5200832ebe87ed42bf0ec27,Immutable pre-run prediction; authorship and timestamp provenance disclosed
+Locked attempt,yes,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/828e8a4cc2f1a747a07a45e2fdc7b75e2a27429e/outputs/locked-price-attempt.json,Locked attempt,,,PENDING instructional-team access check,828e8a4cc2f1a747a07a45e2fdc7b75e2a27429e,Original preserved verbatim
+Locked result,yes,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/828e8a4cc2f1a747a07a45e2fdc7b75e2a27429e/outputs/locked-price-result.json,Locked result,,,PENDING instructional-team access check,828e8a4cc2f1a747a07a45e2fdc7b75e2a27429e,Original preserved verbatim
+Student reflection,yes,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/828e8a4cc2f1a747a07a45e2fdc7b75e2a27429e/docs/locked-price-reflection.json,Student reflection,,,PENDING instructional-team access check,828e8a4cc2f1a747a07a45e2fdc7b75e2a27429e,Original preserved verbatim
+Post-run diagnostics,yes,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/post-run-committee-diagnostics.md,Reverse DCF and cost headroom,,,PENDING instructional-team access check,f9f92f59889e0d3a5eef7981c78df91d03c4b70c,Added after locked experiment; not its prediction or result
+Video 1 script,no,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/video-1-script.md,Unrecorded script and screen directions,,,PENDING instructional-team access check,PENDING final submission freeze,Not an actual transcript
+Video 2 script,no,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/video-2-script.md,Unrecorded script and screen directions,,,PENDING instructional-team access check,PENDING final submission freeze,Not an actual transcript
+Video 3 script,no,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/video-3-script.md,Unrecorded script and screen directions,,,PENDING instructional-team access check,PENDING final submission freeze,Not an actual transcript
+Frozen-file checklist,yes,https://github.com/Ethan-Todd/Fin-439-Capstone/blob/main/docs/frozen-file-checklist.md,Preservation and final freeze status,,,PENDING instructional-team access check,PENDING final submission freeze,Final freeze pending actual video/transcript/access evidence

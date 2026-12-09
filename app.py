@@ -12,7 +12,7 @@ st.caption('OpenAI Codex assisted with integration, validation and draft documen
 st.caption('Educational analysis, not investment advice.')
 st.title('HD: watch or open paper research?')
 st.write('Historical committee case • September 1, 2026, after US market close • Direct HD weight: **0%**')
-st.warning('Historical reconstruction and paper research only. The system is not approved for live decision use.')
+st.warning('Historical baseline action: KEEP HD ON WATCH — 0% direct HD weight. System verdict: DEFER approval for decision use. Historical paper validation only.')
 
 with st.sidebar:
     st.header('Routine scenario controls')
@@ -158,9 +158,14 @@ decision=engine.decide(report['hd_price'],report['transfer'],report['portfolios'
 st.subheader('Committee decision')
 st.write('**'+decision['action']+' — direct HD weight remains 0%.**')
 for reason in decision['reasons']:st.write('- '+reason)
-st.write('**System: '+report['system_recommendation']+'**')
+st.write('**System verdict: DEFER approval for decision use.**')
 st.write('Committee ask: continue paper validation; no live HD position and no ETF reallocation. Reconsider paper research only when price qualifies, the ETF reference passes and qualitative evidence is accepted. Revoke advancement if any gate fails.')
+st.subheader('What would change the decision?')
+st.write('Financial action: open paper research only if HD price is at or below the unrounded $187.8381 ceiling, the fixed ETF reference passes the 5% estimated return and 10% reserve rules, and a valid current qualitative review is accepted. A model hold cannot be overridden. Return to watch if any gate fails. Direct HD weight stays zero; paper research is not a purchase.')
+st.write('System verdict: reconsider DEFER only after a complete and defensibly dated data window, resolved valuation assumptions, credible allocation stability or an explicitly justified policy revision, a resolved qualitative hold, and independent clean-user reproduction. Then bring the evidence back to committee; do not automatically approve. Stop use and consider REJECT if material errors cannot be repaired.')
 with st.expander('Stopping conditions and limitations',expanded=True):
     st.write('Halt for invalid/missing data, insufficient comparison window, a nonpositive/invalid DCF, a mismatched transfer contract, or invalid portfolio inputs. Keep on watch for a failed price, mandate or qualitative gate. Defer system adoption for unresolved timing, sample, valuation and validation evidence.')
-    for line in report['limitations']:st.write('- '+line)
+    for line in report['limitations']:
+        if not line.startswith('No authenticated Purdue AI execution'):st.write('- '+line)
+    st.write('- Actual failed API request, manual Gemma response, analyst correction and completed locked record are preserved in the repository. Older frozen outputs retain their original preparation-stage wording.')
 st.download_button('Download current numerical analysis',json.dumps(report,indent=2),'historical-numerical-analysis.json')

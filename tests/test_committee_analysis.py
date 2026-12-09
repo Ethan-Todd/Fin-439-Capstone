@@ -52,6 +52,8 @@ class CommitteeTests(unittest.TestCase):
         app=AppTest.from_file(str(engine.ROOT/'app.py'),default_timeout=20).run()
         self.assertFalse(app.exception)
         titles=[x.value for x in app.subheader]
+        self.assertIn('What would change the decision?',titles)
+        self.assertTrue(any('System verdict: DEFER' in x.value for x in app.markdown))
         self.assertIn('Reverse DCF — historical $319.77 price',titles)
         self.assertIn('ETF annual cost headroom — fixed 85% SGOV / 15% VOO',titles)
         self.assertTrue(any('KEEP HD ON WATCH' in x.value for x in app.markdown))
