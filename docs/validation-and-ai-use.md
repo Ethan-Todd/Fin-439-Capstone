@@ -46,7 +46,7 @@ README commands are the reproduction route. `python verify.py` reruns routine ch
 
 Synthetic AI guard fixtures are authored engineering inputs, not actual model outputs. Schema and quotation membership do not prove semantic correctness. [AI protocol](ai-protocol.md) explains preservation of rejected outputs, manual failure evidence and analyst acceptance. The actual failure, manual response and student judgment now appear in the evidence chain below. Manual provenance remains self-attested.
 
-## Locked Changed-Input Record — deliberately not started
+## Locked Changed-Input Record — preparation history (superseded below)
 
 The user expressly prohibited running it yet. A blank price-only template and guarded runner are now prepared, but no human prediction has been filled in and no designated run has occurred. Later, the student must choose and write their own material end-to-end change with AI closed, commit/push before execution, and preserve exact input values, predicted and actual effects, reconciliation and chronology. The existing routine tests are already executed and disclosed; do not represent them as an unrun locked case. The prior Project 2 prediction is not a Capstone prediction.
 
@@ -94,8 +94,40 @@ The student's saved reasoning and correction exactly match the quoted text in th
 
 **Important distinction:** the human record did not itself reference the separate passing revalidation. This new reconciliation supplies that link without changing history. The human record contains the old parser's failure; the cause of that stale result was not independently observed. Gemma's original `assessment` is `hold_review`. The software guard PASS is not semantic acceptance and does not change that hold or the saved `qualitative_gate_accepted: false`. The student's correction is genuine supplied evidence of challenging the AI; no new approval is inferred.
 
-## Price-only locked exercise preparation
+## Price-only locked exercise preparation — historical status
 
 [Blank prediction](locked-price-prediction.json), [commit-before-run instructions](locked-price-instructions.md), and `run_locked_price_test.py` are prepared. The changed price, predicted output, expected decision effect and reasoning are blank. The current saved qualitative gate is frozen as false; this preparation does not manufacture a new approval, override the model hold, or run any changed-price case. No Git repository or remote was present at preparation time.
 
 Preparation checks: [four passing guard tests](../outputs/locked-preparation-checks.txt) cover blank prediction refusal, execution attestation, missing Git repository, and refusal to repeat a recorded attempt. These tests do not execute a changed-price financial case.
+
+## Completed price-only execution and student reflection — December 9, 2026
+
+This section supersedes the earlier preparation-stage statements that the prediction was blank and no designated run existed. The original evidence is retained verbatim.
+
+- [Prediction committed before execution](https://github.com/Ethan-Todd/Fin-439-Capstone/blob/95e352edffedaa14e5200832ebe87ed42bf0ec27/docs/locked-price-prediction.json), commit `95e352edffedaa14e5200832ebe87ed42bf0ec27`.
+- [Prediction timestamp and authorship provenance](locked-price-provenance.json): timestamp records Codex saving the student's supplied wording; human AI-off authorship is self-attested, not independently observed.
+- [Immutable attempt record](../outputs/locked-price-attempt.json).
+- [Original locked result](../outputs/locked-price-result.json).
+- [Student reflection, verbatim](locked-price-reflection.json): supplied after AI-assisted factual clarification; no claim that the reflection was written AI-off.
+- [Post-run integrity verification](../outputs/locked-price-verification.json): compares original evidence with prediction-commit Git objects without rerunning the experiment.
+
+The prediction commit was recorded at 17:06:56 UTC. The runner records a matching GitHub branch check at 21:44:21.111156 UTC, followed by execution at 21:44:21.248875–21:44:21.259276 UTC on December 9, 2026. The committed prediction exactly matches both the preserved prediction file and the result's embedded prediction. The attempt's prediction hash, the reflection's source hashes, and all frozen-file hashes agree with their referenced originals/Git objects.
+
+| Saved output | Baseline | Changed case |
+|---|---:|---:|
+| HD price | $319.77 | $270.00 |
+| Downside value per diluted share | $220.9860 | $220.9860 |
+| Proposed paper-review ceiling | $187.8381 | $187.8381 |
+| Price qualifies | No | No |
+| ETF estimated annual return | 5.3323% | 5.3323% |
+| ETF estimated annual volatility | 2.4706% | 2.4706% |
+| SGOV reserve | 85% | 85% |
+| ETF return/reserve checks | PASS | PASS |
+| Qualitative gate | Held closed | Held closed |
+| Allocation stability | FAIL | FAIL |
+| Action | KEEP HD ON WATCH | KEEP HD ON WATCH |
+| Direct HD weight | 0% | 0% |
+
+The student's own reconciliation is in the linked reflection, not substituted with an AI-written reflection. The system recommendation remains REVISE / DEFER approval for decision use; historical paper demonstration only. This price-only case does not establish that a newly accepted qualitative review or a qualifying price would open paper research; those conjunctions are covered separately by development tests.
+
+**Stale nested metadata:** the `before` and `after` reports retain inherited routine-report scope labels and the limitation stating “no locked experiment has been run.” That text is stale boilerplate, not the execution status. The outer result explicitly identifies the designated locked experiment and records its actual execution, prediction commit, remote verification and before/after outputs. The related nested claim that manual-fallback evidence is absent is also stale; the evidence chain above supplies it. These original reports remain unchanged to preserve the run record. The null reflection fields in the result are likewise preserved; the later reflection is linked separately.

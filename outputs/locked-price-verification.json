@@ -1,0 +1,23 @@
+{
+  "verified_at_utc": "2026-12-09T22:10:32.986341+00:00",
+  "prediction_commit": "95e352edffedaa14e5200832ebe87ed42bf0ec27",
+  "verification_scope": "Read-only checks of saved evidence and Git objects; no financial rerun",
+  "checks_passed": [
+    "Prediction bytes match committed blob and embedded result prediction",
+    "Attempt prediction hash and precommit match",
+    "Saved remote-verification SHA matches prediction commit",
+    "Recorded timestamp chronology consistent",
+    "Every recorded frozen-file hash matches its prediction-commit Git blob",
+    "Reflection hashes match preserved records",
+    "HD price is 319.77 before and 270 after; non-price material inputs unchanged",
+    "Both cases retain watch action, zero direct HD, failing price gate, passing ETF mandate and closed qualitative gate"
+  ],
+  "frozen_file_count": 68,
+  "original_record_sha256": {
+    "docs/locked-price-prediction.json": "19dcdc491aaa45e1bc262f9c974db1397fbf88fe37b91a4310f2876c5f1a8626",
+    "outputs/locked-price-attempt.json": "d2d488e81486b925b597ab395d978ff12c06a3eb10796c107440c01661daf1ec",
+    "outputs/locked-price-result.json": "ec137e29f01b91dfac68071ff80d59a2d7dd0fda41ebc17431ca261f4d167243",
+    "docs/locked-price-reflection.json": "ee9fd40ab0d869d86045adcbb25e0e123a041c92b1d4a23f631f165e9c58c1c6"
+  },
+  "limits": "Remote-before-run check and AI-off execution are recorded by the runner; AI-off authorship/execution are self-attested. Timestamp provenance and AI-assisted reflection clarification are disclosed separately."
+}

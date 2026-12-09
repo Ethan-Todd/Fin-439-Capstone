@@ -1,0 +1,546 @@
+{
+  "scope": "Designated student-run HD-price-only locked experiment",
+  "execution_started_at_utc": "2026-12-09T21:44:21.248875+00:00",
+  "execution_completed_at_utc": "2026-12-09T21:44:21.259276+00:00",
+  "precommit": "95e352edffedaa14e5200832ebe87ed42bf0ec27",
+  "precommit_timestamp": "2026-12-09T12:06:56-05:00",
+  "origin": "https://github.com/Ethan-Todd/Fin-439-Capstone.git",
+  "branch": "main",
+  "remote_head_verified_before_execution": "95e352edffedaa14e5200832ebe87ed42bf0ec27",
+  "remote_check_at_utc": "2026-12-09T21:44:21.111156+00:00",
+  "tracked_file_sha256_before": {
+    ".env.example": "67c0e0e53831130a3a4067a3af3e2e953d55cf3f7364f57297f6a05ab37d3e32",
+    ".gitignore": "7155c3c850ab927324e0e1e5ddd01af3a9e37392835b4b77d408633250cc2ce8",
+    "README.md": "8763e38aafc7563b3702fb4970f0db8f006986e3f47c878e5c7d00556058a083",
+    "ai_review.py": "14e8a185d977d0e06db5b5af4b1664f05e04d182c3022631df975d562dd383e3",
+    "app.py": "14747dc028784cfc014908e320bbf5580fceb199d7ab395eabec405306dacaa1",
+    "data/etf_prices_original.csv": "600b080f99353ef49334eeb0a25af10586b89659692c4ee7a08de420fbbac961",
+    "data/operating_scenarios.json": "0bb8f506855ea23259a13ae2e846a30f1ee78234343f143753c2e9a9f298aa52",
+    "docs/ai-protocol.md": "4fac5ac8088bcf56233b502180a996c65da0dce4e3dde2e4d1823d2b5b008829",
+    "docs/data-and-reuse.md": "f75cdf320b936ac9ee7bb6460ebb27521912c7c62e47c2f8107e08afd7b800ab",
+    "docs/decision-memo.md": "684e6b68aa5d8d4338bcead2c4b7b66cb9145bb703f22ff76583c006308040eb",
+    "docs/locked-price-instructions.md": "eaeff59ce92a0fc15f7d6c3f0997292466cce1febc7382180435a449ad87d016",
+    "docs/locked-price-prediction.json": "19dcdc491aaa45e1bc262f9c974db1397fbf88fe37b91a4310f2876c5f1a8626",
+    "docs/locked-price-provenance.json": "a7f7111b14fb7e7c1fdd54e419613c8766a4462614e0bd8a0405e454096452ec",
+    "docs/remaining-work.md": "b646aa6f42444ccf81491331a1ba9d5df4842a51b6210a165108fa402904889d",
+    "docs/requirements-and-status.md": "2fb437f0af79721293128fcedce6a32a7d3c6bfa037b31e983b19599fbf54174",
+    "docs/validation-and-ai-use.md": "d87b5d4dc30ad3e90deefaca6287ae7ac8bc2a8fa02e84e1b61fd41b2e1bda2a",
+    "engine.py": "61a0d81f6679a427ba9c31ca930c2f65c97830eaa07f20e787a42e35f5e988c6",
+    "evidence/ai/gemma-response-14b6e5e53480422b9cf89ead69f193d9.txt": "4e70e759ee6e811ea4380a43b558ec32d5e7f884a6328b227efd71a8e884e1f3",
+    "evidence/ai/judgment-reconciliation-2026-12-09.json": "e35e7d1b24128910f3de09886030cb977c36d6ac478569d1958a266c8ad2d52a",
+    "evidence/ai/manual-prompt-14b6e5e53480422b9cf89ead69f193d9.txt": "233ac51127adbd8ae469203cf02a255cff50c20a1f00824e31bc775a262c260f",
+    "evidence/ai/revalidation-14b6e5e53480422b9cf89ead69f193d9-20261208T161233378896Z.json": "3349cb297bca7a0f4ae4e859a01aeb8038746495090326e7f74e2c75870e0ca7",
+    "evidence/ai/review-0472fdf49e8b4adfbf9ad4f7cc69caf1.json": "746a791b941b5cbae977a513ad0d2a15330cd398bcc34d434eaf6da10d3c660b",
+    "evidence/ai/review-14685a0d10224126be2426aac41255c4.json": "d5a6cac458679762b96432a2faf2657c47076264e0c7c14a0a4d41e51c0409f3",
+    "evidence/ai/review-14b6e5e53480422b9cf89ead69f193d9.json": "062f7c69a13bef6a56aa1f607b425a2a95627a871e3f686a05b5d1784aab691c",
+    "evidence/ai/review-25a6fe62c19d4a02821a6dca1ae2bee0.json": "26e3b997e8fec36b73d4b0e34919ff2b46bc49eed71a94fa26fb9c2ae931b7b3",
+    "evidence/project1/01_base_year_reconciliation.md": "5fb3cf1abe4e8df5b833c5ecf8629d4448e4ac1112e49c002f285b61020ded23",
+    "evidence/project1/03_valuation_basis.md": "b1ce5d3e61e9a0176b66ebff6ec3ac7982b2b6304230291e32b9105c9f969a1b",
+    "evidence/project1/05_part3_visible_output.txt": "1c74d5025ccb918df5342ee5cde9f6ce9c27a4d170cda550d913805c9da2d744",
+    "evidence/project1/13_source_consistency_audit.md": "34593310caa7c350e56f4760ccfde83008d67e255248a414e95873066469c658",
+    "evidence/project1/23_erp_evidence.md": "6089028b1e04afba315ee59f2a29c4c78f37843bbd30a45dda8c12abe8989767",
+    "evidence/project1/part3_analysis.py": "5353853240ec17eb8634cd6dd4129d322c57f9f104d7a229c52836927d5915c7",
+    "evidence/project1/source_evidence/Damodaran_ERPbymonth_downloaded_2026-10-19.xlsx": "56605b608bad9fb49b24206954b3b38eedb364ebee0cc2663e5020e28449cc9f",
+    "evidence/project1/source_evidence/Damodaran_home_downloaded_2026-10-19.html": "755ad4d972431c7852bc0a723630d86cbfc84b14febb259858d1938458c0e0c7",
+    "evidence/project2/price_sources/yahoo_IEF_monthly_2021-09_to_2026-09.json": "9e65e2a6294f1a321e44d09d232f43f8cb81b192d81c38afadb75839e025a6b4",
+    "evidence/project2/price_sources/yahoo_LQD_monthly_2021-09_to_2026-09.json": "0e6cd99beca6c6885c5fe19a4dea2d76267c01a67d1b965fea1b8e0977b27c1b",
+    "evidence/project2/price_sources/yahoo_SGOV_monthly_2021-09_to_2026-09.json": "9a82c4dd83c3cf1674770f449928a577533d5d3f28bb8a648fdf7ba7ab01234c",
+    "evidence/project2/price_sources/yahoo_VOO_monthly_2021-09_to_2026-09.json": "b9f706604c38ad288ed5155b4b4191aeef0343ae65451347df6670938af7c211",
+    "evidence/project2/project_2_mandate.md": "09caba444d56934b82528f6f3c135a3c0c85d192b9d068681bbc5e3898c9d168",
+    "evidence/reuse-manifest.json": "dbc76265618158977c5615525097d32e6f253a1858d6a35c11ac162f10b6069a",
+    "launch_with_purdue.py": "970fff7eb482ad059477c89dc53b38d1f333886cfa2c0745a6df8d4ebf5fccdd",
+    "outputs/cross-component-test.json": "4355b46b925d3188ed7d616b7515c3aa080a876596f2c037e86f7677943a95b6",
+    "outputs/eligible-monthly-prices.csv": "0617b504d1e7a53127591e51f0a622fb68518fbc4658f286faebdd3a8cc37019",
+    "outputs/fence-validation-tests.txt": "483a9af1fd8fba1dc674415e4f076a22704fe6749b9e7fd1782e352aa5582709",
+    "outputs/historical-analysis.json": "08d4649d92f74a2cc941a7a8604635a46554bc36d16bf2e74784f540bcd518eb",
+    "outputs/historical-analysis.md": "29da21376d95d602aad0405c61bdd483ba4c95c0005faa5e4cae7249edc63f26",
+    "outputs/http-health.json": "382182754179767191298a9ff8baf6c8a2879a5f2f4387a461df2dd5b65b14fa",
+    "outputs/install-log.txt": "a192c8082f403559b8b86c0782a1631f3ad1cefb3124aacfd74f4ccbab0f3802",
+    "outputs/locked-preparation-checks.txt": "0f44d5f98fd2d39fdb8f5e125ae59d1c9f0c753ba01d956b2828dee49c9d6dd6",
+    "outputs/original-preservation.json": "d07429ccffed7cc57ec2f0a76ce29f63e6c6fe37a7f063b1afde0dc7babdb70b",
+    "outputs/pip-check.txt": "d60d63ecdcc7ae10222dc4fe924dece58c05c75b3c1dc5c00465909cc50e634c",
+    "outputs/routine-run.txt": "7c1a3957cef9ea88e468685985607fcefc6affee5874e503db366c8ad18bdcb1",
+    "outputs/source-reconciliation.json": "b54e9d9220aea536376d9c7457f21e14bd69dd5c26bf38c31e0c834d788e021b",
+    "outputs/test-results.txt": "c1171d35bb53a3919baa9b4e00c443a4d52bb61645fe3d488641fde90f616753",
+    "outputs/verification-run.txt": "5af9623a3b42f7c2372e5dd99fa4a0fb20ffb1dbab5a991d74b74c3c107c3fd3",
+    "outputs/verification.json": "5af9623a3b42f7c2372e5dd99fa4a0fb20ffb1dbab5a991d74b74c3c107c3fd3",
+    "requirements-lock.txt": "667145601ad4cb3d0800830a6a00cb5f253c387d3618f5eef696514295471cd3",
+    "requirements.txt": "1be6d8368f3ba7395bbdab0b6218ee86bbb099421d68b8c12b1df28dbb034bde",
+    "run_locked_price_test.py": "66581bdd894e6cd42ee8fe7cc8694695da539466ad44ed8fc97200d1bdf2ed4d",
+    "submission-manifest.csv": "d4bc9fd39f66e61f842016f5dd8f132e41a05b1a1255825cb2fb00bda4a399ba",
+    "tests/test_ai_evidence.py": "054a374746226408a7107c25bf44c9bd02ba63edbd6694941b8909a585b36c49",
+    "tests/test_app.py": "17511a71d3bab46e15d302dee78e81e5931392a3fd79abd0ce165c4868279727",
+    "tests/test_finance.py": "45f9e9c456b535cd21f3d1937f5590d7f550b4c6164e2a706ebc8c844aaa2366",
+    "tests/test_json_fences.py": "18e70947216f2e8aa9c485f92df846e53a4798b3de76c54f7aab9cdbfa86aefb",
+    "tests/test_locked_price_guard.py": "b4abef25c063e1b0bc42cf93d0c517e41afb2e799e513f27f85048c079a9147c",
+    "vendor/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/hd_model.py": "766e05103259a7c724190785fd6cbfd47728b32c18745b953d0004eb3a75e765",
+    "vendor/portfolio.py": "0f1e8102d8da432066466b9e2d5007482df9720e23977e06e0906bae1a30bd9c",
+    "verify.py": "78cc924def1c155b54cafa2954fdea414ff7af608d4084c3b21e77ac7c296409"
+  },
+  "ai_off_execution": "Student asserted --attest-ai-off; not independently observed",
+  "prediction_verbatim": "{\n  \"exercise\": \"Capstone HD-price-only Locked Changed-Input Record\",\n  \"input_name\": \"HD price\",\n  \"unit\": \"USD per share\",\n  \"old_value\": 319.77,\n  \"new_value\": 270,\n  \"expected_output_direction\": \"I think HD will still be too expensive for the price gate.\",\n  \"expected_decision_effect\": \"At roughly 44% above the $187.84 paper review ceiling, and roughly 22% above the $220.99 downside DCF, the recommendation would be to keep HD stock with 0% weight.\",\n  \"finance_reasoning\": \"I think HD will still be too expensive for the price gate. At roughly 44% above the $187.84 paper review ceiling, and roughly 22% above the $220.99 downside DCF, the recommendation would be to keep HD stock with 0% weight. It would need to drop further from the current price to meet the criteria.\",\n  \"authored_at_utc\": \"2026-12-09T17:04:53Z\",\n  \"ai_off_authorship_attested\": true,\n  \"changed_case_not_previously_run_attested\": true,\n  \"fixed_conditions\": {\n    \"decision_date\": \"2026-09-01\",\n    \"margin_of_safety\": 0.15,\n    \"reference_weights\": {\n      \"SGOV\": 0.85,\n      \"IEF\": 0.0,\n      \"LQD\": 0.0,\n      \"VOO\": 0.15\n    },\n    \"direct_HD_weight\": 0.0,\n    \"annual_cost\": 0.0,\n    \"source_judgment\": \"evidence/ai/review-0472fdf49e8b4adfbf9ad4f7cc69caf1.json\",\n    \"qualitative_gate_accepted\": false\n  }\n}\n",
+  "before": {
+    "scope": "Routine AI-assisted historical reconstruction; NOT a Locked Changed-Input Record",
+    "decision_date": "2026-09-01",
+    "cutoff": "2026-09-01 after US market close (date-level reconstruction, not intraday proof)",
+    "data": {
+      "cutoff": "2026-09-01 after US market close (date-level reconstruction, not intraday proof)",
+      "first_month_label": "2021-09-01",
+      "last_complete_month_label": "2026-08-01",
+      "last_complete_period_end": "2026-08-31",
+      "price_count": 60,
+      "return_count": 59,
+      "excluded_month_labels": [
+        "2026-09-01"
+      ],
+      "five_year_requirement_satisfied": false,
+      "original_sha256": "600b080f99353ef49334eeb0a25af10586b89659692c4ee7a08de420fbbac961",
+      "filtered_sha256": "0617b504d1e7a53127591e51f0a622fb68518fbc4658f286faebdd3a8cc37019",
+      "availability": "Period-complete reconstruction using later-retrieved adjusted prices; not a September 1 vintage archive."
+    },
+    "sample_returns_used": 59,
+    "hd_price": 319.77,
+    "price_basis": "Reused Project 1 September 1 close; source audit retained, exchange-quality archive incomplete",
+    "proposed_margin_of_safety": 0.15,
+    "corporate_cases": {
+      "Downside": {
+        "explicit_pv": 64361.33799738672,
+        "terminal_pv": 209452.07458101344,
+        "enterprise_value": 273813.41257840017,
+        "cash": 0.0,
+        "debt": 52896.0,
+        "equity_value": 220917.41257840017,
+        "value_per_share": 220.98600088743962,
+        "terminal_share": 0.7649445387232141,
+        "fcff_usd_millions": [
+          15380.24183060235,
+          15689.956196351282,
+          16233.067945725928,
+          16835.732861292592,
+          17267.17350009713
+        ],
+        "wacc": 0.08198434559001862,
+        "terminal_growth": 0.025,
+        "scenario_cause": "Housing affordability keeps big projects weak; fixed-cost deleverage and input costs pressure margins while committed capability spending continues.",
+        "balance_gap_max": 1.4551915228366852e-11,
+        "cash_gap_max": 0.0
+      },
+      "Base": {
+        "explicit_pv": 67197.74660677894,
+        "terminal_pv": 219621.89599945102,
+        "enterprise_value": 286819.64260623,
+        "cash": 0.0,
+        "debt": 52896.0,
+        "equity_value": 233923.64260623,
+        "value_per_share": 233.9962689642135,
+        "terminal_share": 0.7657142795515102,
+        "fcff_usd_millions": [
+          15658.54895180784,
+          16567.152351104505,
+          17094.70561815545,
+          17636.47810696457,
+          18105.57088168642
+        ],
+        "wacc": 0.08198434559001862,
+        "terminal_growth": 0.025,
+        "scenario_cause": "FY2026 uses the midpoint of total-sales and comparable-sales guidance; acquired/new capacity fades as organic repair-and-remodel demand normalizes.",
+        "balance_gap_max": 1.4551915228366852e-11,
+        "cash_gap_max": 0.0
+      },
+      "Upside": {
+        "explicit_pv": 70717.71026783777,
+        "terminal_pv": 236012.33128371634,
+        "enterprise_value": 306730.0415515541,
+        "cash": 0.0,
+        "debt": 52896.0,
+        "equity_value": 253834.0415515541,
+        "value_per_share": 253.9128494983043,
+        "terminal_share": 0.7694464164314607,
+        "fcff_usd_millions": [
+          16057.74670089157,
+          17161.685999574358,
+          18175.861580251898,
+          18840.344753106292,
+          19456.794021212096
+        ],
+        "wacc": 0.08198434559001862,
+        "terminal_growth": 0.025,
+        "scenario_cause": "Stronger project demand raises volume and utilization; acquisition integration and operating leverage improve margins while higher reinvestment supports growth.",
+        "balance_gap_max": 1.4551915228366852e-11,
+        "cash_gap_max": 0.0
+      }
+    },
+    "transfer": {
+      "issuer": "HD",
+      "metric": "downside_dcf_per_diluted_share",
+      "unit": "USD/share",
+      "decision_date": "2026-09-01",
+      "diluted_shares_millions": 999.689626,
+      "value": 220.98600088743962
+    },
+    "portfolios": {
+      "85/15 paper reference": {
+        "weights": {
+          "SGOV": 0.85,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VOO": 0.15
+        },
+        "gross_estimated_return": 0.05332329444650688,
+        "annual_cost": 0.0,
+        "net_estimated_return": 0.05332329444650688,
+        "volatility": 0.02470562673308218,
+        "reserve_weight": 0.85,
+        "verdict": "PASS",
+        "violated_rules": []
+      },
+      "100% SGOV policy benchmark": {
+        "weights": {
+          "SGOV": 1.0,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VOO": 0.0
+        },
+        "gross_estimated_return": 0.037178659776174586,
+        "annual_cost": 0.0,
+        "net_estimated_return": 0.037178659776174586,
+        "volatility": 0.005031239088174905,
+        "reserve_weight": 1.0,
+        "verdict": "FAIL",
+        "violated_rules": [
+          "Estimated annual return below 5%"
+        ]
+      },
+      "Equal weight": {
+        "weights": {
+          "SGOV": 0.25,
+          "IEF": 0.25,
+          "LQD": 0.25,
+          "VOO": 0.25
+        },
+        "gross_estimated_return": 0.04232901283495209,
+        "annual_cost": 0.0,
+        "net_estimated_return": 0.04232901283495209,
+        "volatility": 0.07480169851406773,
+        "reserve_weight": 0.25,
+        "verdict": "FAIL",
+        "violated_rules": [
+          "Estimated annual return below 5%"
+        ]
+      },
+      "Inverse volatility (fixed eligible full sample)": {
+        "weights": {
+          "SGOV": 0.8696849281097809,
+          "IEF": 0.057737664363173326,
+          "LQD": 0.04485961230556307,
+          "VOO": 0.027717795221482742
+        },
+        "gross_estimated_return": 0.03563260938234264,
+        "annual_cost": 0.0,
+        "net_estimated_return": 0.03563260938234264,
+        "volatility": 0.013526857935358157,
+        "reserve_weight": 0.8696849281097809,
+        "verdict": "FAIL",
+        "violated_rules": [
+          "Estimated annual return below 5%"
+        ]
+      }
+    },
+    "decision": {
+      "action": "KEEP HD ON WATCH",
+      "direct_HD_weight": 0.0,
+      "price_qualifies": false,
+      "mandate_passes": true,
+      "qualitative_accepted": false,
+      "review_ceiling": 187.83810075432368,
+      "reasons": [
+        "HD price exceeds proposed paper-review ceiling",
+        "Qualitative evidence review not accepted by analyst"
+      ],
+      "meaning": "Paper research only; no HD purchase, no change to ETF reference, no live capital authorization."
+    },
+    "controls": {
+      "annual_cost": 0.0,
+      "etf_return_shift": 0.0,
+      "wacc_shift": 0.0,
+      "operating_growth_shift": 0.0,
+      "last_36": false
+    },
+    "stability": {
+      "full_eligible_optimum": {
+        "weights": {
+          "SGOV": 0.85,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VOO": 0.15
+        },
+        "expected_return": 0.05332329444650688,
+        "volatility": 0.02470562673308218,
+        "reserve_eligible_weight": 0.85
+      },
+      "last_36_optimum": {
+        "weights": {
+          "SGOV": 0.95,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VOO": 0.05
+        },
+        "expected_return": 0.05261253052753902,
+        "volatility": 0.0069838945735239315,
+        "reserve_eligible_weight": 0.95
+      },
+      "largest_weight_change": 0.09999999999999999,
+      "passes_five_point_condition": false
+    },
+    "system_recommendation": "REVISE / DEFER approval for decision use; permit historical paper demonstration only",
+    "limitations": [
+      "59 eligible monthly returns, not the mandate five years of 60 returns.",
+      "Later-retrieved adjusted prices are not a frozen September 1 vintage; no historical point-in-time safety claim.",
+      "The 85/15 reference and proposed policy are reused retrospectively, not proven to have been selected by September 1.",
+      "Historical arithmetic estimates are not forecasts guaranteed to occur or realized portfolio performance. Annual rebalancing, turnover and taxes are not simulated.",
+      "WACC beta/debt/tax proxies, dilution and excess cash remain provisional; original end-year five-period DCF convention retained, not a stub-period September valuation.",
+      "No authenticated Purdue AI execution or manual-fallback evidence is supplied yet; no locked experiment has been run.",
+      "VOO may include indirect HD exposure; direct HD weight remains zero, no look-through weight has been measured."
+    ],
+    "context_sha256": "7c772d4f734ae5f23e204d8d28c1140183c5200dc96de4abc59479aca76f87cb"
+  },
+  "after": {
+    "scope": "Routine AI-assisted historical reconstruction; NOT a Locked Changed-Input Record",
+    "decision_date": "2026-09-01",
+    "cutoff": "2026-09-01 after US market close (date-level reconstruction, not intraday proof)",
+    "data": {
+      "cutoff": "2026-09-01 after US market close (date-level reconstruction, not intraday proof)",
+      "first_month_label": "2021-09-01",
+      "last_complete_month_label": "2026-08-01",
+      "last_complete_period_end": "2026-08-31",
+      "price_count": 60,
+      "return_count": 59,
+      "excluded_month_labels": [
+        "2026-09-01"
+      ],
+      "five_year_requirement_satisfied": false,
+      "original_sha256": "600b080f99353ef49334eeb0a25af10586b89659692c4ee7a08de420fbbac961",
+      "filtered_sha256": "0617b504d1e7a53127591e51f0a622fb68518fbc4658f286faebdd3a8cc37019",
+      "availability": "Period-complete reconstruction using later-retrieved adjusted prices; not a September 1 vintage archive."
+    },
+    "sample_returns_used": 59,
+    "hd_price": 270,
+    "price_basis": "Hypothetical user scenario, not observed historical price",
+    "proposed_margin_of_safety": 0.15,
+    "corporate_cases": {
+      "Downside": {
+        "explicit_pv": 64361.33799738672,
+        "terminal_pv": 209452.07458101344,
+        "enterprise_value": 273813.41257840017,
+        "cash": 0.0,
+        "debt": 52896.0,
+        "equity_value": 220917.41257840017,
+        "value_per_share": 220.98600088743962,
+        "terminal_share": 0.7649445387232141,
+        "fcff_usd_millions": [
+          15380.24183060235,
+          15689.956196351282,
+          16233.067945725928,
+          16835.732861292592,
+          17267.17350009713
+        ],
+        "wacc": 0.08198434559001862,
+        "terminal_growth": 0.025,
+        "scenario_cause": "Housing affordability keeps big projects weak; fixed-cost deleverage and input costs pressure margins while committed capability spending continues.",
+        "balance_gap_max": 1.4551915228366852e-11,
+        "cash_gap_max": 0.0
+      },
+      "Base": {
+        "explicit_pv": 67197.74660677894,
+        "terminal_pv": 219621.89599945102,
+        "enterprise_value": 286819.64260623,
+        "cash": 0.0,
+        "debt": 52896.0,
+        "equity_value": 233923.64260623,
+        "value_per_share": 233.9962689642135,
+        "terminal_share": 0.7657142795515102,
+        "fcff_usd_millions": [
+          15658.54895180784,
+          16567.152351104505,
+          17094.70561815545,
+          17636.47810696457,
+          18105.57088168642
+        ],
+        "wacc": 0.08198434559001862,
+        "terminal_growth": 0.025,
+        "scenario_cause": "FY2026 uses the midpoint of total-sales and comparable-sales guidance; acquired/new capacity fades as organic repair-and-remodel demand normalizes.",
+        "balance_gap_max": 1.4551915228366852e-11,
+        "cash_gap_max": 0.0
+      },
+      "Upside": {
+        "explicit_pv": 70717.71026783777,
+        "terminal_pv": 236012.33128371634,
+        "enterprise_value": 306730.0415515541,
+        "cash": 0.0,
+        "debt": 52896.0,
+        "equity_value": 253834.0415515541,
+        "value_per_share": 253.9128494983043,
+        "terminal_share": 0.7694464164314607,
+        "fcff_usd_millions": [
+          16057.74670089157,
+          17161.685999574358,
+          18175.861580251898,
+          18840.344753106292,
+          19456.794021212096
+        ],
+        "wacc": 0.08198434559001862,
+        "terminal_growth": 0.025,
+        "scenario_cause": "Stronger project demand raises volume and utilization; acquisition integration and operating leverage improve margins while higher reinvestment supports growth.",
+        "balance_gap_max": 1.4551915228366852e-11,
+        "cash_gap_max": 0.0
+      }
+    },
+    "transfer": {
+      "issuer": "HD",
+      "metric": "downside_dcf_per_diluted_share",
+      "unit": "USD/share",
+      "decision_date": "2026-09-01",
+      "diluted_shares_millions": 999.689626,
+      "value": 220.98600088743962
+    },
+    "portfolios": {
+      "85/15 paper reference": {
+        "weights": {
+          "SGOV": 0.85,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VOO": 0.15
+        },
+        "gross_estimated_return": 0.05332329444650688,
+        "annual_cost": 0.0,
+        "net_estimated_return": 0.05332329444650688,
+        "volatility": 0.02470562673308218,
+        "reserve_weight": 0.85,
+        "verdict": "PASS",
+        "violated_rules": []
+      },
+      "100% SGOV policy benchmark": {
+        "weights": {
+          "SGOV": 1.0,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VOO": 0.0
+        },
+        "gross_estimated_return": 0.037178659776174586,
+        "annual_cost": 0.0,
+        "net_estimated_return": 0.037178659776174586,
+        "volatility": 0.005031239088174905,
+        "reserve_weight": 1.0,
+        "verdict": "FAIL",
+        "violated_rules": [
+          "Estimated annual return below 5%"
+        ]
+      },
+      "Equal weight": {
+        "weights": {
+          "SGOV": 0.25,
+          "IEF": 0.25,
+          "LQD": 0.25,
+          "VOO": 0.25
+        },
+        "gross_estimated_return": 0.04232901283495209,
+        "annual_cost": 0.0,
+        "net_estimated_return": 0.04232901283495209,
+        "volatility": 0.07480169851406773,
+        "reserve_weight": 0.25,
+        "verdict": "FAIL",
+        "violated_rules": [
+          "Estimated annual return below 5%"
+        ]
+      },
+      "Inverse volatility (fixed eligible full sample)": {
+        "weights": {
+          "SGOV": 0.8696849281097809,
+          "IEF": 0.057737664363173326,
+          "LQD": 0.04485961230556307,
+          "VOO": 0.027717795221482742
+        },
+        "gross_estimated_return": 0.03563260938234264,
+        "annual_cost": 0.0,
+        "net_estimated_return": 0.03563260938234264,
+        "volatility": 0.013526857935358157,
+        "reserve_weight": 0.8696849281097809,
+        "verdict": "FAIL",
+        "violated_rules": [
+          "Estimated annual return below 5%"
+        ]
+      }
+    },
+    "decision": {
+      "action": "KEEP HD ON WATCH",
+      "direct_HD_weight": 0.0,
+      "price_qualifies": false,
+      "mandate_passes": true,
+      "qualitative_accepted": false,
+      "review_ceiling": 187.83810075432368,
+      "reasons": [
+        "HD price exceeds proposed paper-review ceiling",
+        "Qualitative evidence review not accepted by analyst"
+      ],
+      "meaning": "Paper research only; no HD purchase, no change to ETF reference, no live capital authorization."
+    },
+    "controls": {
+      "annual_cost": 0.0,
+      "etf_return_shift": 0.0,
+      "wacc_shift": 0.0,
+      "operating_growth_shift": 0.0,
+      "last_36": false
+    },
+    "stability": {
+      "full_eligible_optimum": {
+        "weights": {
+          "SGOV": 0.85,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VOO": 0.15
+        },
+        "expected_return": 0.05332329444650688,
+        "volatility": 0.02470562673308218,
+        "reserve_eligible_weight": 0.85
+      },
+      "last_36_optimum": {
+        "weights": {
+          "SGOV": 0.95,
+          "IEF": 0.0,
+          "LQD": 0.0,
+          "VOO": 0.05
+        },
+        "expected_return": 0.05261253052753902,
+        "volatility": 0.0069838945735239315,
+        "reserve_eligible_weight": 0.95
+      },
+      "largest_weight_change": 0.09999999999999999,
+      "passes_five_point_condition": false
+    },
+    "system_recommendation": "REVISE / DEFER approval for decision use; permit historical paper demonstration only",
+    "limitations": [
+      "59 eligible monthly returns, not the mandate five years of 60 returns.",
+      "Later-retrieved adjusted prices are not a frozen September 1 vintage; no historical point-in-time safety claim.",
+      "The 85/15 reference and proposed policy are reused retrospectively, not proven to have been selected by September 1.",
+      "Historical arithmetic estimates are not forecasts guaranteed to occur or realized portfolio performance. Annual rebalancing, turnover and taxes are not simulated.",
+      "WACC beta/debt/tax proxies, dilution and excess cash remain provisional; original end-year five-period DCF convention retained, not a stub-period September valuation.",
+      "No authenticated Purdue AI execution or manual-fallback evidence is supplied yet; no locked experiment has been run.",
+      "VOO may include indirect HD exposure; direct HD weight remains zero, no look-through weight has been measured."
+    ],
+    "context_sha256": "04076e741d50393a168b5935807bf82ced301c4996ec3bd9c37073ed476b6426"
+  },
+  "only_material_input_changed": "HD price, USD/share; context/hash/price-basis labels update as derived metadata",
+  "qualitative_gate": "Frozen closed from original saved judgment and model hold; no new acceptance or reuse of a stale accepted review",
+  "current_original_response_validation": {
+    "status": "PASS",
+    "schema_version": 2,
+    "parser_version": 2,
+    "errors": [],
+    "boundary": "Schema, exact quotes and context only; KPI discrimination needs human judgment."
+  },
+  "frozen_files_unchanged": true,
+  "human_actual_decision_effect": null,
+  "human_reconciliation": null,
+  "status": "Measured output only; student reflection still required in a separate record"
+}
