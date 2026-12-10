@@ -1,0 +1,23 @@
+I’m Ethan Todd. I used OpenAI Codex for coding, debugging, testing, and documentation, and Purdue GenAI Studio with Gemma for qualitative scenario review. The analysis and final decisions are mine. This project is for educational purposes and is not investment advice.
+
+My financial recommendation is to keep Home Depot on watch with zero direct weight. My system recommendation is to defer approval for decision use and continue paper validation.
+
+This is a historical case from September 1, 2026. The downside DCF is about 221 dollars per diluted share. My proposed 15 percent margin of safety sets the paper-review ceiling at 187 dollars and 84 cents. The historical price of 319 dollars and 77 cents exceeds that ceiling.
+
+The fixed paper reference is 85 percent SGOV and 15 percent VOO. It estimates a 5.33 percent annual return at zero additional modeled cost. It passes both the 5 percent return requirement and the 10 percent SGOV reserve requirement. The all-SGOV benchmark estimates 3.72 percent and falls short of the return requirement.
+
+The reverse DCF asks what revenue growth would support the historical price in this model. Holding WACC, terminal growth, and the other assumptions fixed, the model implies about 9.73 percent revenue growth in 2026 and 8.73 percent each year from 2027 through 2030. That’s what the historical price implies under those assumptions. My threshold for opening paper research is still 187 dollars and 84 cents.
+
+On the portfolio side, the same ETF mix can absorb about 33 basis points of additional annual cost using the full eligible sample and about 181 basis points using the 36-month sample before its estimated return falls below 5 percent. That difference shows how sensitive the cushion is to the estimation window.
+
+In a separate hypothetical stress, I assumed VOO fell 35 percent in one year and SGOV was flat. The reference portfolio lost 5.25 percent before additional costs. With a 1 percent SGOV loss as well, it lost 6.1 percent. These figures show what happens under those specific shocks.
+
+In my locked experiment, I lowered the historical price input to 270 dollars. It was still above the paper-review ceiling. The ETF checks passed, qualitative acceptance stayed closed, and Home Depot stayed on watch at zero direct weight.
+
+The ETF estimate uses 59 completed monthly returns, and the later-retrieved prices don’t establish what was available on the decision date. Some valuation inputs are still provisional. The allocation also moved 10 percentage points across estimation windows, exceeding my five-point stability limit.
+
+I’d open paper research only if the price were at or below the ceiling, the ETF reference passed both mandate checks, and I accepted valid, current qualitative evidence.
+
+Before reconsidering system approval, I’d want better evidence on data availability, a complete estimation window, stronger support for the valuation inputs, a resolved qualitative review, and independent reproduction. I’d also want the allocation to pass the stability check or a clear reason to revise that policy.
+
+My request today is to keep Home Depot on watch and defer system approval while continuing paper validation.
