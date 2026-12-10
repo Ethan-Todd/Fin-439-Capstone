@@ -1,0 +1,19 @@
+I’m Ethan Todd. I used OpenAI Codex for coding, debugging, testing, and documentation, and Purdue GenAI Studio with Gemma for qualitative scenario review. The analysis and final decisions are mine. This project is for educational purposes and is not investment advice.
+
+This Streamlit app connects a Home Depot valuation to an ETF mandate for a simulated committee. The case date is September 1, 2026. The baseline assumes zero additional annual ETF cost. Actual implementation costs could reduce returns.
+
+The valuation engine forecasts free cash flow to the firm, discounts the forecast and terminal value, and adjusts for debt, cash, and diluted shares. The downside value is about 221 dollars per share. Applying a 15 percent margin of safety gives a paper-review ceiling of 187 dollars and 84 cents. The historical price was 319 dollars and 77 cents, so it fails the price check.
+
+The portfolio side uses completed monthly observations to estimate annual return and risk. We have 59 returns because I excluded the incomplete September bar. The 85 percent SGOV and 15 percent VOO reference estimates a 5.33 percent annual return and holds 85 percent in SGOV. It passes the 5 percent return requirement and the 10 percent reserve requirement. The all-SGOV benchmark estimates 3.72 percent and fails the return requirement.
+
+The third check is qualitative. The app validates the response against the scenario cards and checks that the quotes match. I then judge whether the interpretation is useful. My correction to Gemma’s operating leverage KPI is saved, and the qualitative gate remains closed.
+
+To open paper research, the app requires all three checks to pass. The price has to be at or below the ceiling, the ETF reference has to meet both numerical requirements, and I have to accept valid qualitative evidence. Direct Home Depot weight stays at zero.
+
+In the development test, the hypothetical price is 178 dollars and 45 cents, so it passes the valuation check. The test supplies simulated qualitative acceptance. With zero additional cost, paper review opens. When I apply a 200-basis-point annual cost shock, the ETF return estimate drops to about 3.33 percent. The mandate fails and the app keeps Home Depot on watch. That shows how a qualifying price can still be blocked by the portfolio mandate.
+
+The locked experiment is a separate record. I committed and pushed my prediction before running the change from 319 dollars and 77 cents to 270 dollars. The result stayed on watch. The price was still above the ceiling, the ETF checks passed, and qualitative acceptance stayed closed.
+
+I added the reverse DCF and cost-headroom diagnostics afterward. The reverse DCF estimates the growth path implied by the historical price under fixed assumptions. The cost-headroom check shows how much expense the fixed ETF reference can absorb under two estimation windows.
+
+My system verdict is to defer approval for decision use. The repo contains the calculations and saved evidence so a reviewer can trace how the app reached that decision.
