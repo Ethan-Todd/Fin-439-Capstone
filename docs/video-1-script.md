@@ -8,44 +8,30 @@ This project is for educational purposes and is not investment advice.
 
 **Recording script, not a transcript. Not yet recorded or verified against speech.**
 
-About 4–5 minutes including pauses; hard maximum 6:00.
+**Target:** about 3 minutes at my speaking pace; hard maximum 6:00.
 
-**Before recording:** Open the GitHub-rendered `docs/recording-evidence.md` at section 1 in one browser tab. Use this page only; keep a small face-camera overlay visible without covering the evidence. Keep this script on a separate device or printed, outside the capture. Do not click any API or experiment button. Read the two opening statements above aloud before continuing. Section cues below are not spoken. Planned sequence is not a verified timestamp index.
+**Before recording:** Open GitHub-rendered `docs/recording-evidence.md` at section 1. Keep the script outside the recording and my face visible. Do not click an API or experiment button. Read the three opening statements above aloud.
 
-### Show section 1: What I reused
+### Show the reuse and integration section
 
-My capstone joins two projects for a simulated buy-side investment committee, using a historical September first, twenty twenty-six case and zero additional annual ETF cost as the baseline. Project 1 gave me Home Depot's operating scenarios and free cash flow valuation. Project 2 gave me ETF return estimates, portfolio risk calculations and mandate checks. I reused that work rather than starting a third unrelated system.
+I built this capstone for a simulated buy-side investment committee using a historical September first, twenty twenty-six case. I reused Project 1's Home Depot operating scenarios and FCFF valuation, and Project 2's ETF return, risk and mandate checks. I did not build an unrelated third system.
 
-The important connection is that the downside value per share becomes an input to the investment gate. The system applies my proposed fifteen-percent margin of safety, then checks the portfolio mandate and qualitative review before it can open paper research. Direct Home Depot weight stays zero.
+The integration passes downside value per diluted share into a paper-review ceiling. My proposed fifteen-percent margin of safety changes about two hundred twenty-one dollars of downside value into a ceiling of about one hundred eighty-eight dollars. The investment gate then checks the eighty-five-percent SGOV and fifteen-percent VOO reference, the ten-percent SGOV reserve, and qualitative evidence. Direct HD weight remains zero.
 
-Codex helped me integrate the code, debug failures and develop tests. That assistance did not replace my responsibility for the assumptions or recommendation.
+Codex helped me integrate code, debug failures and write tests. I remain responsible for the assumptions and recommendation.
 
-### Scroll to section 2: Failed Purdue request and exact prompt
+### Scroll to the AI evidence section
 
-The generative-AI component had a narrower job. I asked it to interpret the downside and upside narratives, quote the supporting text and propose a KPI that could help distinguish the scenarios. Those narratives are retained analyst assumptions, not direct quotations from Home Depot management.
+I gave the generative-AI component a limited task: interpret the downside and upside scenario cards, quote them exactly, and propose one KPI that might distinguish them. The cards are analyst assumptions, not new issuer facts.
 
-My actual Purdue API request failed. The saved category is network or TLS failure, and no HTTP status was captured. I cannot infer a more specific cause from that record or claim that the API returned a successful answer.
+My Purdue API request failed with a saved network or TLS failure and no HTTP status. I do not claim a successful API answer. I then used the manual Gemma protocol and preserved the exact prompt and original response.
 
-I then used the manual protocol with the same prompt and saved the original Gemma response. Its provenance is self-attested, and the exact prompt and response remain in the repository.
+The first validator failed because the response was wrapped in a Markdown JSON fence. I changed the parser to allow one outer fence, saved a separate revalidation, and kept the original response and failure unchanged. The checks verified schema, context hash, exact quotations and prohibited numeric claims. They could not decide whether the KPI was financially useful.
 
-### Scroll through section 3: Original manual Gemma response
+Gemma proposed an operating-leverage KPI. I kept it as a supplementary idea, but I challenged the interpretation: an operating-leverage ratio can become unstable when revenue growth is near zero, and WACC and diluted shares do not belong inside that operating ratio. I would also review comparable demand, operating margin, acquisition integration and input costs.
 
-The recorded model is Gemma four, twenty-six B, A four B. Here is the original answer, including its Markdown wrapper. Gemma proposed operating leverage and interpreted the difference between the scenarios. I kept the original output even where I disagreed with it.
+The model's `hold_review` remained in force. A format PASS did not become investment approval. The required comparison with an independent second AI output is still a remaining evidence step.
 
-### Scroll to section 4: Machine validation and my correction
+### Finish on camera
 
-The first machine validation failed because the JSON was inside Markdown fences. The parser was changed to permit one outer JSON code block, and the separate revalidation passed. The raw response and original failure were not overwritten.
-
-That pass checked the required structure, exact source quotations and whether the response matched the current context. It also screened numerical claims that the model was not supposed to make. Those checks cannot decide whether a proposed KPI is economically useful.
-
-My correction was to keep operating leverage as a supplementary metric. When revenue growth is very small, the ratio can fluctuate greatly. I would also use comparable sales growth and operating margin, and examine management's discussion of project demand, acquisition integration and input costs.
-
-I also challenged the suggestion that WACC or diluted share count belonged in the operating leverage ratio. Neither does. That was a financial judgment I had to make rather than accept the output because it looked structured.
-
-The saved correction did not turn the model's hold into approval. The qualitative gate remains closed. The record even retains the earlier parser failure in my saved judgment, with a separate reconciliation linking it to the later pass.
-
-The course also requires two independent system outputs on the same task. That paired comparison is still outstanding; my arithmetic tests and this one Gemma response do not substitute for it.
-
-### Stay on section 4; finish on camera
-
-The lesson for me is that AI output can pass a format check and still need substantive challenge. My financial action is to keep HD on watch with zero direct weight. My system verdict is defer approval for decision use while I continue paper validation and address the remaining evidence and stability limitations.
+My financial action is to keep HD on watch with zero direct HD weight. My system verdict is defer approval for decision use while I continue paper validation.

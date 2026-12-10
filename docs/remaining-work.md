@@ -5,7 +5,7 @@
 The app, evidence-linked documents, required launch-post draft and recording scripts are prepared. Actual videos and transcripts remain missing. The locked prediction, result and reflection are already preserved; do not rerun that experiment.
 
 - [ ] Confirm my simulated committee, 0 bp baseline cost, WATCH/0% direct HD and DEFER decisions; review the newly added hypothetical stress assumptions and the supplied scripts.
-- [ ] Complete the [two-system comparison](two-system-comparison.md): reuse the saved Gemma output, obtain one independent same-prompt output, and write my comparison. Recover missing material AI-use details where available; otherwise retain the existing explicit gaps.
+- [ ] Complete the [two-system comparison](two-system-comparison.md): compare the saved Gemma output with the saved Claude response and write my own comparison and disposition. Recover missing material AI-use details where available; otherwise retain the existing explicit gaps.
 - [ ] Rehearse and record three distinct videos with face on camera: Video 1 ≤6:00, Video 2 ≤10:00, Video 3 ≤8:00. Video 3 must begin on the running app. Follow [recording guide](recording-guide.md).
 - [ ] Upload to YouTube as Unlisted or Public and enable captions/transcripts. Supply actual URLs, runtimes and section timestamps.
 - [ ] Verify the actual spoken transcripts and substantive finance terms/numbers, then add the three `.txt` transcripts. Scripts do not substitute for transcripts.

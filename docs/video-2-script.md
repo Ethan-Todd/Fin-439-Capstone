@@ -8,52 +8,34 @@ This project is for educational purposes and is not investment advice.
 
 **Recording script, not a transcript. Not yet recorded or verified against speech.**
 
-About 5–6 minutes including scrolling; hard maximum 10:00.
+**Target:** about 7 minutes at my speaking pace; hard maximum 10:00.
 
-**Before recording:** Start the app using the README command. Open two browser tabs only: (1) live app at `http://127.0.0.1:8502` with default controls, (2) GitHub-rendered `docs/recording-evidence.md` at section 5. Keep your face visible. Keep the script outside the capture. Do not run the locked command. Read the opening statements aloud on the live app.
+**Before recording:** Start the app with the README command. Open only the live app and GitHub-rendered `docs/recording-evidence.md` at section 5. Keep the script outside the capture, keep my face visible, and do not run the locked command. Read the opening statements aloud.
 
-### Screen 1 — live app: top metrics and corporate valuation
+### Screen 1 — valuation and mandate
 
-This is a Python and Streamlit application for a simulated buy-side committee using a historical September first, twenty twenty-six decision date. My baseline assumes zero additional annual ETF cost, not free implementation. The interface combines an operating valuation with an investment mandate. It does not authorize buying Home Depot.
+This Streamlit app joins a corporate valuation and an ETF mandate for a simulated buy-side committee deciding a historical September first, twenty twenty-six case. My baseline assumes zero additional annual ETF cost; that does not mean implementation is free.
 
-The corporate engine starts with the reused operating scenarios and forecasts free cash flow to the firm. It discounts those cash flows and terminal value, then uses the debt, cash and diluted-share bridge to calculate value per share.
+The corporate engine reuses operating scenarios, forecasts FCFF, discounts explicit and terminal value, and bridges debt, cash and diluted shares. The downside value is about two hundred twenty-one dollars per diluted share. My proposed fifteen-percent margin of safety produces a paper-review ceiling of about one hundred eighty-eight dollars. The inherited HD price is three hundred nineteen dollars and seventy-seven cents, so the price gate fails.
 
-The downside result is about two hundred twenty-one dollars per diluted share. The capstone passes that value through a checked interface: issuer, date, units and share denominator must agree. My proposed fifteen-percent margin of safety turns it into a maximum paper-review price of about one hundred eighty-eight dollars.
+The investment side uses completed monthly observations to estimate arithmetic annual returns and covariance-based risk. The fixed paper reference is eighty-five percent SGOV and fifteen percent VOO. It estimates about five point three three percent annual return, with an eighty-five-percent SGOV reserve, so it passes the five-percent return and ten-percent reserve rules. The all-SGOV policy benchmark estimates about three point seven two percent and fails the return rule. These are historical estimates, not realized performance. The usable sample has fifty-nine returns because the incomplete September bar is excluded.
 
-At the inherited historical price of three hundred nineteen dollars and seventy-seven cents, the price gate fails.
+### Scroll to qualitative evidence and decision logic
 
-### Screen 1 — scroll to ETF reference and fixed comparisons
+The qualitative component validates a response against the scenario cards, context hash and exact quotations. Because the authenticated request failed, the saved manual Gemma response is the evidence record. A valid schema is necessary, but I still have to judge the interpretation. My saved correction challenged the operating-leverage KPI, and the qualitative gate remains closed.
 
-The investment side uses completed monthly observations to estimate annual arithmetic returns and covariance-based risk. The fixed paper reference is eighty-five percent SGOV and fifteen percent VOO. Its estimated annual return is about five point three three percent, with eighty-five percent in the reserve asset.
+The decision logic requires all three conditions before opening paper research: HD price at or below the ceiling, the fixed ETF reference passing its numerical rules, and my acceptance of valid qualitative evidence. Direct HD weight remains zero.
 
-It passes the five-percent return and ten-percent reserve rules. The all-SGOV policy benchmark fails the return rule. A numerical pass does not establish suitability, and these estimates are not realized portfolio performance.
+### Scroll to the cross-component test
 
-The file provides fifty-nine monthly returns after the incomplete September bar is excluded. That is one short of sixty. A shorter-window comparison also fails our allocation-stability condition.
+This development test uses a hypothetical HD price of one hundred seventy-eight dollars and forty-five cents, which passes valuation, and synthetic qualitative acceptance. At zero additional ETF cost, the gate opens. A two-hundred-basis-point annual cost shock lowers estimated return to about three point three three percent. The ETF mandate then fails and the decision stays watch. This confirms that a qualifying valuation cannot override a failed shared mandate.
 
-### Screen 1 — scroll past diagnostics to qualitative evidence review
+### Scroll to locked record and diagnostics
 
-The qualitative component sends scenario evidence to Purdue's model and validates the response. The historical request failed, so the saved manual Gemma response is used as evidence. A valid schema and matching quotations are necessary, but I still have to judge the interpretation and KPI.
+The locked experiment is separate. My prediction was committed in commit `95e352ed` before the runner changed price from three hundred nineteen dollars and seventy-seven cents to two hundred seventy dollars. The result stayed watch: price failed, ETF checks passed, and qualitative acceptance stayed closed. I do not rerun it.
 
-The app will not advance on missing or stale evidence, a model hold, or absent my acceptance. My saved correction is evidence that I challenged the answer, not automatic permission to bypass the hold.
+The reverse DCF and cost-headroom checks were added afterward. The reverse DCF asks what growth path would support the historical price under fixed assumptions. The cost-headroom check tests the fixed eighty-five-fifteen reference under two estimation windows. Neither changes the locked result.
 
-### Switch once to Screen 2 — evidence board, section 5
+### Finish on the decision screen
 
-These excerpts show the integration. The ceiling is eighty-five percent of downside value. Net ETF return is the historical gross estimate minus an additional annual cost deduction. The decision collects failed gates. It opens paper research only when no gate fails, and direct HD weight remains zero in either outcome.
-
-### Scroll to section 6: Cross-component contradiction
-
-This saved development test isolates the mandate veto. At a hypothetical price of one hundred seventy-eight dollars and forty-five cents, valuation qualifies. The control uses synthetic qualitative acceptance and opens paper research at zero additional cost.
-
-Adding two hundred basis points of annual ETF cost lowers estimated return to about three point three three percent. The system then keeps HD on watch, even though valuation still qualifies. Synthetic acceptance here tests software behavior; it is not my actual approval.
-
-### Scroll to section 7: Locked prediction and result
-
-The locked experiment is a separate record. Here is the link to my prediction in commit ninety-five-e-three-five-two-e, before execution. The recorded runner checked that same commit on GitHub before testing the price change from three hundred nineteen dollars and seventy-seven cents to two hundred seventy dollars.
-
-The result stayed keep HD on watch. Price still failed, ETF checks passed, and the qualitative gate was held closed. My reflection is saved separately. The original result contains stale nested wording about no experiment having run; its outer record contains the actual execution and chronology.
-
-### Scroll to section 8; finish
-
-The reverse DCF and cost-headroom diagnostics were added after that run. They are development checks, not part of the locked prediction. Their tests verify repricing within a stated tolerance and the ETF verdict immediately below and above its cost threshold.
-
-The system's current verdict is defer approval for decision use. The repository preserves what was tested, what was reused, and what remains uncertain, so another person can inspect the decision without relying on my narration.
+My current system verdict is defer approval for decision use. The repository shows the calculations, evidence boundaries, preserved records and remaining limitations so another reviewer can inspect the decision.
