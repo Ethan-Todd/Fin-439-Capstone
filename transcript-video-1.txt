@@ -1,0 +1,13 @@
+I’m Ethan Todd. I used OpenAI Codex for coding, debugging, testing, and documentation, and Purdue GenAI Studio with Gemma for qualitative scenario review. The analysis and final decisions are mine. This project is for educational purposes and is not investment advice.
+
+I built this capstone for a simulated buy-side investment committee using a historical case from September 1, 2026. From Project 1, I reused my Home Depot operating scenarios and discounted cash flow valuation. From Project 2, I reused my ETF return, risk, and mandate checks.
+
+The two projects connect through the downside value per share. My proposed 15 percent margin of safety takes that value from about 221 dollars to a paper-review ceiling of about 188 dollars. The app also checks whether the 85 percent SGOV and 15 percent VOO reference meets the portfolio mandate and whether I’ve accepted the qualitative evidence. Direct Home Depot weight stays at zero.
+
+I asked Gemma to compare the downside and upside operating scenarios, quote them exactly, and propose one KPI that might distinguish them. The scenarios are my modeling assumptions.
+
+The Purdue API request failed with a network or TLS error, so I used the manual protocol and saved the exact prompt and Gemma’s original reply. The first validation failed because Gemma wrapped the JSON in a Markdown code block. I updated the parser to handle that formatting and saved the passing revalidation separately. The checks covered the response format, the context hash, the exact quotes, and restrictions on numeric claims.
+
+Gemma proposed an operating leverage ratio. I kept it as a supporting metric because it can swing sharply when revenue growth is close to zero. I’d check comparable sales and operating margin alongside it, then look at management’s discussion of project demand, acquisitions, and input costs. I also corrected Gemma’s explanation because WACC and diluted shares don’t enter the ratio. The machine validation passed, and the qualitative gate stayed closed.
+
+My financial recommendation is to keep Home Depot on watch at zero direct weight. My system recommendation is to defer approval for decision use and continue paper validation.
