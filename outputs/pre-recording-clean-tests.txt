@@ -1,0 +1,51 @@
+test_accepted_evidence_cannot_override_price_or_mandate (test_ai_evidence.AIEvidenceTests.test_accepted_evidence_cannot_override_price_or_mandate) ... ok
+test_api_capture_exact_prompt_raw_and_guard_without_secret (test_ai_evidence.AIEvidenceTests.test_api_capture_exact_prompt_raw_and_guard_without_secret) ... ok
+test_credential_echo_suppressed (test_ai_evidence.AIEvidenceTests.test_credential_echo_suppressed) ... ok
+test_failed_credentialed_attempt_retains_safe_error_and_manual_link (test_ai_evidence.AIEvidenceTests.test_failed_credentialed_attempt_retains_safe_error_and_manual_link) ... ok
+test_human_reasoning_verbatim_and_original_unchanged (test_ai_evidence.AIEvidenceTests.test_human_reasoning_verbatim_and_original_unchanged) ... ok
+test_invalid_response_still_preserved (test_ai_evidence.AIEvidenceTests.test_invalid_response_still_preserved) ... ok
+test_default_and_mandate_failure_flow (test_app.AppTests.test_default_and_mandate_failure_flow) ... 2026-12-10 12:01:43.067 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+/Users/ethantodd/Documents/Codex/2026-08-25/op/FIN 439/.python/cpython-3.14.7-macos-aarch64-none/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 401: 'synthetic-secret-never-a-real-key'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_purdue_missing_configuration_fails_safely (test_app.AppTests.test_purdue_missing_configuration_fails_safely) ... ok
+test_committee_panels (test_committee_analysis.CommitteeTests.test_committee_panels) ... 2026-12-10 12:01:54.001 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-10 12:01:54.089 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_cost_boundary_both_windows (test_committee_analysis.CommitteeTests.test_cost_boundary_both_windows) ... ok
+test_no_bracket_and_invalid_range (test_committee_analysis.CommitteeTests.test_no_bracket_and_invalid_range) ... ok
+test_reprices_and_changes_only_growth (test_committee_analysis.CommitteeTests.test_reprices_and_changes_only_growth) ... ok
+test_reused_solver_unchanged (test_committee_analysis.CommitteeTests.test_reused_solver_unchanged) ... ok
+test_zero_cost_shortfall (test_committee_analysis.CommitteeTests.test_zero_cost_shortfall) ... ok
+test_ai_hold_cannot_advance (test_finance.FinanceTests.test_ai_hold_cannot_advance) ... ok
+test_ai_missing_invalid_stale_unsupported_claim (test_finance.FinanceTests.test_ai_missing_invalid_stale_unsupported_claim) ... ok
+test_all_gates_and_exact_boundary (test_finance.FinanceTests.test_all_gates_and_exact_boundary) ... ok
+test_bad_risk_matrix (test_finance.FinanceTests.test_bad_risk_matrix) ... ok
+test_contract_mismatch (test_finance.FinanceTests.test_contract_mismatch) ... ok
+test_cross_component_mandate_veto (test_finance.FinanceTests.test_cross_component_mandate_veto) ... ok
+test_frequency_missing_and_insufficient_data (test_finance.FinanceTests.test_frequency_missing_and_insufficient_data) ... ok
+test_independent_dcf_and_bridge (test_finance.FinanceTests.test_independent_dcf_and_bridge) ... ok
+test_independent_numpy_portfolio (test_finance.FinanceTests.test_independent_numpy_portfolio) ... ok
+test_invalid_financial_inputs (test_finance.FinanceTests.test_invalid_financial_inputs) ... ok
+test_known_two_asset_risk (test_finance.FinanceTests.test_known_two_asset_risk) ... ok
+test_monthly_cutoff_and_shortfall (test_finance.FinanceTests.test_monthly_cutoff_and_shortfall) ... ok
+test_operating_scenarios_and_balances (test_finance.FinanceTests.test_operating_scenarios_and_balances) ... ok
+test_sensitivities_and_fixed_weights (test_finance.FinanceTests.test_sensitivities_and_fixed_weights) ... ok
+test_source_snapshots_and_transcription (test_finance.FinanceTests.test_source_snapshots_and_transcription) ... ok
+test_fence_does_not_bypass_existing_checks (test_json_fences.FenceTests.test_fence_does_not_bypass_existing_checks) ... ok
+test_plain_and_single_fence_same_result_raw_unchanged (test_json_fences.FenceTests.test_plain_and_single_fence_same_result_raw_unchanged) ... ok
+test_prose_multiple_nested_wrong_language_and_broken_json_rejected (test_json_fences.FenceTests.test_prose_multiple_nested_wrong_language_and_broken_json_rejected) ... ok
+test_blank_template_refuses_and_does_not_touch_git (test_locked_price_guard.LockedPreparationTests.test_blank_template_refuses_and_does_not_touch_git) ... ok
+test_execution_attestation_required_before_git (test_locked_price_guard.LockedPreparationTests.test_execution_attestation_required_before_git) ... ok
+test_existing_attempt_prevents_repetition (test_locked_price_guard.LockedPreparationTests.test_existing_attempt_prevents_repetition) ... ok
+test_no_repository_blocks_before_any_remote_operation (test_locked_price_guard.LockedPreparationTests.test_no_repository_blocks_before_any_remote_operation) ... ok
+test_current_text_and_inputs_update (test_prerecording_audit.PreRecordingTests.test_current_text_and_inputs_update) ... 2026-12-10 12:01:54.294 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_original_evidence_hashes (test_prerecording_audit.PreRecordingTests.test_original_evidence_hashes) ... ok
+test_saved_review_order_uses_recorded_time (test_prerecording_audit.PreRecordingTests.test_saved_review_order_uses_recorded_time) ... ok
+test_stress_known_answers_and_cost (test_prerecording_audit.PreRecordingTests.test_stress_known_answers_and_cost) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 11.545s
+
+OK

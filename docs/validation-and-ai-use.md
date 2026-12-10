@@ -164,3 +164,7 @@ The five checks answer different questions:
 The full-sample reference has only 33.2329 bp of annual estimated-return buffer at zero additional cost. A separate uniform 25 bp expected-return haircut leaves 5.0823% (PASS); a 50 bp haircut leaves 4.8323% (FAIL). The same buffer must cover any combination of overestimated return and additional annual cost; it is not two independent cushions. These are development sensitivities, not forecasts or automatic reallocation rules. [Saved calculations](../outputs/pre-recording-claims.json).
 
 The pre-recording audit also changed saved-response ordering from file modification time to retained interaction/save timestamps. A clean Git checkout does not preserve original filesystem modification times; the new order keeps the intended latest saved manual response consistent without altering any evidence file.
+
+## Completed clean-checkout verification — December 10, 2026
+
+The agent cloned GitHub commit `18a34d19173add2fee13062e416ea63f07f2d26f`, created a new Python 3.14.7 environment, installed the lock file, passed `pip check` and all 40 tests, and verified Streamlit health and HTTP 200. [Exact scope and logs](../outputs/pre-recording-clean-checkout.json) distinguish sandbox permissions from app failures. This is not a fresh-human-user run. The original protected evidence hashes still match, and the designated locked experiment was not rerun. A classmate run is optional additional evidence, not a missing required attachment.

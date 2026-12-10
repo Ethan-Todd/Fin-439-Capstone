@@ -1,0 +1,44 @@
+{
+  "verified_at_utc": "2026-12-10T17:05:17.932656+00:00",
+  "checkout_commit": "18a34d19173add2fee13062e416ea63f07f2d26f",
+  "source": "https://github.com/Ethan-Todd/Fin-439-Capstone.git",
+  "method": "Agent cloned GitHub into /private/tmp/fin439-capstone-clean-20261210 and created a separate venv; not a fresh-human-user run.",
+  "python": "3.14.7",
+  "platform": "macOS-26.3-arm64-arm-64bit",
+  "commands": [
+    {
+      "command": "python3.14 -m venv .venv",
+      "exit_code": 0
+    },
+    {
+      "command": ".venv/bin/python -m pip install -r requirements-lock.txt",
+      "exit_code": 0
+    },
+    {
+      "command": ".venv/bin/python -m pip check",
+      "exit_code": 0
+    },
+    {
+      "command": ".venv/bin/python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "tests": 40
+    },
+    {
+      "command": ".venv/bin/python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8514 --server.headless true --browser.gatherUsageStats false",
+      "result": "Started; /_stcore/health returned ok and / returned HTTP 200; stopped after verification."
+    }
+  ],
+  "environment_limitations": [
+    "First sandbox launch failed PermissionError binding localhost; same command succeeded with permission.",
+    "Sandbox HTTP request could not reach server; permitted request returned health ok and HTTP 200.",
+    "Port 8514 substituted for README 8502 as README permits."
+  ],
+  "logs_sha256": {
+    "pre-recording-clean-install.txt": "d5ceb94509698bad995e6af6fa07797d97d61ce7fc2c5227b688c59209dfabff",
+    "pre-recording-clean-tests.txt": "77534375ffcb720be78b49599ea4989111ad2f322a79564139ddc83901545b72",
+    "pre-recording-clean-pip-check.txt": "d60d63ecdcc7ae10222dc4fe924dece58c05c75b3c1dc5c00465909cc50e634c"
+  },
+  "protected_files_unchanged": true,
+  "locked_experiment_rerun": false,
+  "clean_checkout_tracked_changes": false
+}
